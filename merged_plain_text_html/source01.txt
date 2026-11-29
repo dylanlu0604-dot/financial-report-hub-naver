@@ -124,7 +124,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[債券] Weekly Credit Monitor - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-11-17
 Pages: 18
 Extraction status: ok
 
@@ -4264,8 +4264,8 @@ Compliance Notice
 ## Document 080: [投資] 11_13, 젠슨 황 해임으로 불확실성은 진정됐으나, 유가와 금리 부담은 공존 - 키움증권
 
 Source PDF: all report pdf/[投資] 11_13, 젠슨 황 해임으로 불확실성은 진정됐으나, 유가와 금리 부담은 공존 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-13
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 

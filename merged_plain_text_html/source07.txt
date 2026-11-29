@@ -23125,7 +23125,7 @@ KB금융 수정TP(원)
 
 Source PDF: all report pdf/[產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-11-17
 Pages: 7
 Extraction status: ok
 
@@ -27806,7 +27806,7 @@ COMPLIANCE NOTICE
 
 Source PDF: all report pdf/[產業] 바텀 피싱 시기 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-11-23
 Pages: 21
 Extraction status: ok
 
@@ -32866,7 +32866,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 시장이 밀어주는 때는 반드시 다시 온다 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-11-19
 Pages: 44
 Extraction status: ok
 
@@ -52666,7 +52666,7 @@ Notice
 
 Source PDF: all report pdf/[總經] 11_23, Kiwoom Morning Letter - 키움증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-11-20
 Pages: 2
 Extraction status: ok
 
@@ -53674,7 +53674,7 @@ Compliance notice
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-11-16
 Pages: 4
 Extraction status: ok
 

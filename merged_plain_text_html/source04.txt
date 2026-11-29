@@ -28949,8 +28949,8 @@ P.51
 ## Document 274: [產業] [ESG] 결속은 나의 무기_ 주주제안 지분율 요건에 미달해도, 연대하면 된다 - 한화투자증권
 
 Source PDF: all report pdf/[產業] [ESG] 결속은 나의 무기_ 주주제안 지분율 요건에 미달해도, 연대하면 된다 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-13
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -31073,7 +31073,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산 Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-11-18
 Pages: 4
 Extraction status: ok
 

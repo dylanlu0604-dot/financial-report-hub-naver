@@ -5161,8 +5161,8 @@ USD/CNH WTI    브렌트유
 ## Document 066: [公司] [009150] 삼성전기 - NDR 후기_ _가격 저항이 없다 & 기판 탑 2 도약” - SK증권
 
 Source PDF: all report pdf/[公司] [009150] 삼성전기 - NDR 후기_ _가격 저항이 없다 & 기판 탑 2 도약” - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-11-13
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -9180,7 +9180,7 @@ Appendix
 
 Source PDF: all report pdf/[投資] THE GLOBAL 주간 증시 전략 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-11-16
 Pages: 3
 Extraction status: ok
 
@@ -11805,7 +11805,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-25
+Date: 2026-11-23
 Pages: 12
 Extraction status: ok
 
@@ -53924,8 +53924,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 468: [總經] (매크로 따라잡기) 금융여건 변화, 연준의 긴축 속도를 결정 - 키움증권
 
 Source PDF: all report pdf/[總經] (매크로 따라잡기) 금융여건 변화, 연준의 긴축 속도를 결정 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-13
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -56925,7 +56925,7 @@ Hanwha Macro Monthly | AI 의존도와 Non-AI [한화리서치]
 
 Source PDF: all report pdf/[總經] Market Weekly Check ME up! - 다올투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-11-20
 Pages: 6
 Extraction status: ok
 
