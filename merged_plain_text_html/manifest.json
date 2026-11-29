@@ -2,101 +2,101 @@
   {
     "html_file": "source01.html",
     "text_file": "source01.txt",
-    "documents": 49,
-    "characters": 1132382,
-    "html_bytes": 1973790,
-    "text_bytes": 1955415,
-    "first_title": "001_[債券] 10월 FOMC 의사록_ 10월 동결은 인상 속도 조절용 - 키움증권",
-    "last_title": "502_[總經] 주식시장이 외환시장을 흔든다 - iM증권"
+    "documents": 46,
+    "characters": 1086850,
+    "html_bytes": 1923543,
+    "text_bytes": 1908515,
+    "first_title": "020_[債券] [12월] 관망 전환 - 신한투자증권",
+    "last_title": "468_[總經] Everything Fall_ 주요 자산가격 동반 급락 - iM증권"
   },
   {
     "html_file": "source02.html",
     "text_file": "source02.txt",
-    "documents": 49,
-    "characters": 1131661,
-    "html_bytes": 1901657,
-    "text_bytes": 1887039,
-    "first_title": "004_[債券] 11월 금통위 Preview_ 금리 하단 확인 - 신한투자증권",
-    "last_title": "504_[總經] 혼란의 금융시장, 아직은 질서있는 혼란 - iM증권"
+    "documents": 46,
+    "characters": 1086890,
+    "html_bytes": 1867089,
+    "text_bytes": 1857310,
+    "first_title": "017_[債券] [11월 금통위 Review] 'Family Fight' 시작. 결과는 3.50%로 수렴할 것 - SK증권",
+    "last_title": "467_[總經] ESG 공시에 대한 연구 동향과 시사점 - 유안타증권"
   },
   {
     "html_file": "source03.html",
     "text_file": "source03.txt",
-    "documents": 49,
-    "characters": 1130811,
-    "html_bytes": 1906756,
-    "text_bytes": 1893021,
-    "first_title": "016_[債券] [11월 4주] 듀레이션 ‘확대’로 상향 - 하나증권",
-    "last_title": "488_[總經] [2027년 환율 전망] 흑자는 쌓여도, 원화를 움직이는 건 자금의 방향 - 하나증권"
+    "documents": 47,
+    "characters": 1086757,
+    "html_bytes": 1909629,
+    "text_bytes": 1894228,
+    "first_title": "007_[債券] 11월 금통위 Review_ 추가 인상 전망 유지 - 키움증권",
+    "last_title": "454_[總經] 11_24, Kiwoom Morning Letter - 키움증권"
   },
   {
     "html_file": "source04.html",
     "text_file": "source04.txt",
-    "documents": 50,
-    "characters": 1131752,
-    "html_bytes": 1980754,
-    "text_bytes": 1966103,
-    "first_title": "013_[債券] 2027년 주목할 ESG 채권시장 이슈 - 정책 지원과 유틸리티 섹터 발행 지속 여부 - 키움증권",
-    "last_title": "494_[總經] Everything Fall_ 주요 자산가격 동반 급락 - iM증권"
+    "documents": 47,
+    "characters": 1086793,
+    "html_bytes": 1906202,
+    "text_bytes": 1890696,
+    "first_title": "005_[債券] 11월 금통위 Preview_ 예고된 성장 전망 상향과 인상이지만 - 키움증권",
+    "last_title": "471_[總經] 다시 강화된 달러와 미 국채 금리간 상관관계 - iM증권"
   },
   {
     "html_file": "source05.html",
     "text_file": "source05.txt",
-    "documents": 52,
-    "characters": 1130814,
-    "html_bytes": 1909272,
-    "text_bytes": 1893534,
-    "first_title": "010_[債券] 11월 금통위_ 인상 시점은 열려 있고, 금리 상방은 커졌다 - iM증권",
-    "last_title": "496_[總經] 경제의 판도를 움직이는 변수들_ 공급 병목이 만든 가격에 보폭을 키울 필요는 없다 - 유안타증권"
+    "documents": 48,
+    "characters": 1086901,
+    "html_bytes": 1799583,
+    "text_bytes": 1784662,
+    "first_title": "018_[債券] [11월 금통위 프리뷰] 주가보다 실물 - 하나증권",
+    "last_title": "477_[總經] 현 주가 급락 장세, 위기 혹은 경기침체를 의미하나_ - iM증권"
   },
   {
     "html_file": "source06.html",
     "text_file": "source06.txt",
-    "documents": 52,
-    "characters": 1130814,
-    "html_bytes": 1970851,
-    "text_bytes": 1954258,
-    "first_title": "006_[債券] 11월 금통위 Review_ 자신감과 불확실성의 공존 - 유진투자증권",
-    "last_title": "483_[總經] 11_27, Kiwoom Morning Letter - 키움증권"
+    "documents": 48,
+    "characters": 1086918,
+    "html_bytes": 1878336,
+    "text_bytes": 1860749,
+    "first_title": "015_[債券] 26 년 11 월 금통위 만장일치 인상 전망. ‘호미’의 결과는 최종금리 3.50% - SK증권",
+    "last_title": "476_[總經] 주식시장이 외환시장을 흔든다 - iM증권"
   },
   {
     "html_file": "source07.html",
     "text_file": "source07.txt",
-    "documents": 50,
-    "characters": 1130820,
-    "html_bytes": 2012587,
-    "text_bytes": 1997144,
-    "first_title": "003_[債券] 11_23 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "501_[總經] 신한 FX Check-up - 신한투자증권"
+    "documents": 48,
+    "characters": 1086953,
+    "html_bytes": 1839829,
+    "text_bytes": 1826396,
+    "first_title": "002_[債券] 11_16 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "473_[總經] 불편한 두개의 차트 _ 엔비디아 및 코스피 - iM증권"
   },
   {
     "html_file": "source08.html",
     "text_file": "source08.txt",
-    "documents": 51,
-    "characters": 1132222,
-    "html_bytes": 1972551,
-    "text_bytes": 1958730,
-    "first_title": "002_[債券] 11_16 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "497_[總經] 다시 강화된 달러와 미 국채 금리간 상관관계 - iM증권"
+    "documents": 49,
+    "characters": 1086406,
+    "html_bytes": 1902788,
+    "text_bytes": 1884522,
+    "first_title": "003_[債券] 11_23 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "478_[總經] 혼란의 금융시장, 아직은 질서있는 혼란 - iM증권"
   },
   {
     "html_file": "source09.html",
     "text_file": "source09.txt",
     "documents": 51,
-    "characters": 1132305,
-    "html_bytes": 1825930,
-    "text_bytes": 1808715,
-    "first_title": "034_[債券] Daily Bond Morning Brief(2026.11.25) - 다올투자증권",
-    "last_title": "503_[總經] 현 주가 급락 장세, 위기 혹은 경기침체를 의미하나_ - iM증권"
+    "characters": 1086447,
+    "html_bytes": 1786558,
+    "text_bytes": 1771016,
+    "first_title": "001_[債券] 10월 FOMC 의사록_ 10월 동결은 인상 속도 조절용 - 키움증권",
+    "last_title": "475_[總經] 신한 FX Check-up - 신한투자증권"
   },
   {
     "html_file": "source10.html",
     "text_file": "source10.txt",
-    "documents": 51,
-    "characters": 1132355,
-    "html_bytes": 1949091,
-    "text_bytes": 1935505,
-    "first_title": "005_[債券] 11월 금통위 Preview_ 예고된 성장 전망 상향과 인상이지만 - 키움증권",
-    "last_title": "482_[總經] 11_27 Weekly Macro _ 양호한 경기 흐름과 금융시장 간 괴리 - 키움증권"
+    "documents": 48,
+    "characters": 1086868,
+    "html_bytes": 1806304,
+    "text_bytes": 1794055,
+    "first_title": "011_[債券] 11월 금통위_ 추가 긴축의 명분과 불확실성 - 교보증권",
+    "last_title": "464_[總經] [Global Markets Monitor] VIX로 살펴본 매수 타이밍 - IBK투자증권"
   }
 ]
