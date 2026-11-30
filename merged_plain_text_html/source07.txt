@@ -39613,7 +39613,7 @@ COMPANY REPORT
 
 Source PDF: all report pdf/[產業] 높아진 문턱 앞에서 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-17
+Date: 2026-11-23
 Pages: 42
 Extraction status: ok
 

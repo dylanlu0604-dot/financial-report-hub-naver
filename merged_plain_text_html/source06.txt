@@ -58999,7 +58999,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[總經] 11_23, Kiwoom Morning Letter - 키움증권.pdf
 Report source: Naver Securities
-Date: 2026-11-20
+Date: 2026-11-23
 Pages: 2
 Extraction status: ok
 

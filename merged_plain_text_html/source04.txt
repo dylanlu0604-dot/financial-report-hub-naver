@@ -11062,7 +11062,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-16
+Date: 2026-11-30
 Pages: 8
 Extraction status: ok
 
@@ -12886,7 +12886,7 @@ LS 50,232  (0.2) 84.7  (2.4) (2.7) 6.2  9.1  (6.2) (6.2) 89.3  12.5  6.4  0.7  6
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-11-20
+Date: 2026-11-27
 Pages: 1
 Extraction status: ok
 
@@ -67175,7 +67175,7 @@ Compliance notice
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-16
+Date: 2026-11-30
 Pages: 4
 Extraction status: ok
 
