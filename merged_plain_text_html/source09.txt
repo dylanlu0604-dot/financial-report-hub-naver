@@ -1918,8 +1918,8 @@ KB금융 수정TP(원)
 ## Document 073: [投資] 11_20, 5,000pt선에서 전개되는 수급 공방전의 의미 - 키움증권
 
 Source PDF: all report pdf/[投資] 11_20, 5,000pt선에서 전개되는 수급 공방전의 의미 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -27336,8 +27336,8 @@ Compliance Notice
 ## Document 217: [投資] 비트코인·금 동반 하락 점검과 토큰화 예금 상용화 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 비트코인·금 동반 하락 점검과 토큰화 예금 상용화 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 
@@ -33932,8 +33932,8 @@ KB금융 수정TP(원)
 ## Document 263: [產業] 2027년 전망_ 기준은 사이클과 주주환원 - iM증권
 
 Source PDF: all report pdf/[產業] 2027년 전망_ 기준은 사이클과 주주환원 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 78
 Extraction status: ok
 
@@ -43851,7 +43851,7 @@ IBKS RESEARCH │123
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-01
+Date: 2026-11-23
 Pages: 1
 Extraction status: ok
 
@@ -59166,8 +59166,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 431: [產業] 스페이스X 수혜주 찾기 - 하나증권
 
 Source PDF: all report pdf/[產業] 스페이스X 수혜주 찾기 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 15
 Extraction status: ok
 

@@ -5434,8 +5434,8 @@ USD/CNH WTI    브렌트유
 ## Document 063: [債券] 채권 Daily (26.11.20) - 유안타증권
 
 Source PDF: all report pdf/[債券] 채권 Daily (26.11.20) - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -14633,7 +14633,7 @@ CPI 정부 목표치 CPI 관리 하한선
 
 Source PDF: all report pdf/[投資] 조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-12-03
+Date: 2026-11-30
 Pages: 400
 Extraction status: ok
 
@@ -37003,7 +37003,7 @@ Hold(보유): KOSPI 대비 기대수익률 -10~10%                              
 
 Source PDF: all report pdf/[產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-01
+Date: 2026-11-24
 Pages: 7
 Extraction status: ok
 
@@ -40283,7 +40283,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] Weekly Amazon Beauty Check - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-11-25
+Date: 2026-12-02
 Pages: 10
 Extraction status: ok
 
@@ -60496,8 +60496,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 494: [產業] 한-중 FTA 후속협상_ 항공_엔터_외인카지노 - 한화투자증권
 
 Source PDF: all report pdf/[產業] 한-중 FTA 후속협상_ 항공_엔터_외인카지노 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -66941,7 +66941,7 @@ Compliance notice
 
 Source PDF: all report pdf/[總經] 신한 Econ Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-30
+Date: 2026-11-23
 Pages: 5
 Extraction status: ok
 

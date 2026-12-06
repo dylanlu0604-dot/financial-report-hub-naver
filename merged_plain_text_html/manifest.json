@@ -4,8 +4,8 @@
     "text_file": "source01.txt",
     "documents": 55,
     "characters": 1368329,
-    "html_bytes": 2370799,
-    "text_bytes": 2354892,
+    "html_bytes": 2370785,
+    "text_bytes": 2354878,
     "first_title": "011_[債券] 12월 채권 & 매크로 이슈 점검_ 선반영 vs. 미반영 - 키움증권",
     "last_title": "547_[總經] 한국 11월 소비자물가; 기저효과의 상하방 압력 공존 - 신한투자증권"
   },
@@ -14,8 +14,8 @@
     "text_file": "source02.txt",
     "documents": 54,
     "characters": 1367791,
-    "html_bytes": 2435995,
-    "text_bytes": 2414730,
+    "html_bytes": 2435974,
+    "text_bytes": 2414709,
     "first_title": "012_[債券] 2026년 ESG 채권시장 동향 점검 - 키움증권",
     "last_title": "550_[總經] 한국 수출_ 정점을 향해 - 대신증권"
   },
@@ -24,8 +24,8 @@
     "text_file": "source03.txt",
     "documents": 55,
     "characters": 1367766,
-    "html_bytes": 2318402,
-    "text_bytes": 2302445,
+    "html_bytes": 2318388,
+    "text_bytes": 2302431,
     "first_title": "008_[債券] 11월 금통위_ 높아진 불확실성, 관망 우위 - 신한투자증권",
     "last_title": "539_[總經] 신한 FX Check-up - 신한투자증권"
   },
@@ -34,8 +34,8 @@
     "text_file": "source04.txt",
     "documents": 55,
     "characters": 1367851,
-    "html_bytes": 2320595,
-    "text_bytes": 2302611,
+    "html_bytes": 2320574,
+    "text_bytes": 2302590,
     "first_title": "004_[債券] 11월 금통위 Preview_ 예고된 성장 전망 상향과 인상이지만 - 키움증권",
     "last_title": "549_[總經] 한국 물가 예측모형_ 비용에서 수요 압력으로 - 신한투자증권"
   },
@@ -54,8 +54,8 @@
     "text_file": "source06.txt",
     "documents": 55,
     "characters": 1367763,
-    "html_bytes": 2346327,
-    "text_bytes": 2330911,
+    "html_bytes": 2346320,
+    "text_bytes": 2330904,
     "first_title": "001_[債券] 11_23 Kiwoom Fixed Income Weekly Review - 키움증권",
     "last_title": "548_[總經] 한국 11월 수출입; 반도체 중심 수출 호조 지속 - 신한투자증권"
   },
@@ -64,8 +64,8 @@
     "text_file": "source07.txt",
     "documents": 56,
     "characters": 1367795,
-    "html_bytes": 2406727,
-    "text_bytes": 2388373,
+    "html_bytes": 2406706,
+    "text_bytes": 2388352,
     "first_title": "006_[債券] 11월 금통위 Review_ 추가 인상 전망 유지 - 키움증권",
     "last_title": "541_[總經] 엔-원 환율, 어디까지 떨어지나 - iM증권"
   },
@@ -74,8 +74,8 @@
     "text_file": "source08.txt",
     "documents": 55,
     "characters": 1367761,
-    "html_bytes": 2279763,
-    "text_bytes": 2262931,
+    "html_bytes": 2279714,
+    "text_bytes": 2262882,
     "first_title": "002_[債券] 11_30 Kiwoom Fixed Income Weekly Review - 키움증권",
     "last_title": "542_[總經] 정점을 향해가는 강한 경제의 역설 - 대신증권"
   },
@@ -84,8 +84,8 @@
     "text_file": "source09.txt",
     "documents": 55,
     "characters": 1367763,
-    "html_bytes": 2466421,
-    "text_bytes": 2449527,
+    "html_bytes": 2466393,
+    "text_bytes": 2449499,
     "first_title": "007_[債券] 11월 금통위 “매(hawk)처럼 비둘기(dove)처럼” - 대신증권",
     "last_title": "523_[總經] 12_04, Kiwoom Morning Letter - 키움증권"
   },
@@ -94,8 +94,8 @@
     "text_file": "source10.txt",
     "documents": 55,
     "characters": 1367770,
-    "html_bytes": 2346286,
-    "text_bytes": 2326616,
+    "html_bytes": 2346258,
+    "text_bytes": 2326588,
     "first_title": "005_[債券] 11월 금통위 Review_ 자신감과 불확실성의 공존 - 유진투자증권",
     "last_title": "551_[總經] 현 주가 급락 장세, 위기 혹은 경기침체를 의미하나_ - iM증권"
   }

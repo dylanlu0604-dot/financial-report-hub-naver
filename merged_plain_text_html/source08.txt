@@ -345,8 +345,8 @@ Compliance Notice
 ## Document 003: [債券] 11월 금통위 Preview_ 금리 하단 확인 - 신한투자증권
 
 Source PDF: all report pdf/[債券] 11월 금통위 Preview_ 금리 하단 확인 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 13
 Extraction status: ok
 
@@ -1619,8 +1619,8 @@ A9. 금년 8월 성장률 전망치는 3.3%로 제시. 2026년 11월 경제전�
 ## Document 028: [債券] Daily Bond Morning Brief(2026.11.20) - 다올투자증권
 
 Source PDF: all report pdf/[債券] Daily Bond Morning Brief(2026.11.20) - 다올투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -7790,8 +7790,8 @@ Compliance Notice
 ## Document 112: [投資] [Beyond Memory, Taiwan] AI 포트폴리오의 완성, 2027년 대만 투자전략 - 유안타증권
 
 Source PDF: all report pdf/[投資] [Beyond Memory, Taiwan] AI 포트폴리오의 완성, 2027년 대만 투자전략 - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 58
 Extraction status: ok
 
@@ -11873,8 +11873,8 @@ Compliance Notice
 ## Document 152: [投資] [미국은 지금] 美 AI 칩 규제, 줄 선 맛집에 빈자린 없다 - 키움증권
 
 Source PDF: all report pdf/[投資] [미국은 지금] 美 AI 칩 규제, 줄 선 맛집에 빈자린 없다 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 10
 Extraction status: ok
 
@@ -14816,8 +14816,8 @@ Compliance Notice
 ## Document 178: [投資] IBKS 2027년 미국 증시 전망 Approaching an Inflection Point - IBK투자증권
 
 Source PDF: all report pdf/[投資] IBKS 2027년 미국 증시 전망 Approaching an Inflection Point - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 35
 Extraction status: ok
 
@@ -19909,8 +19909,8 @@ Compliance Notice
 ## Document 254: [產業] 2027 Outlook_ 빈곤 속의 풍요 - 키움증권
 
 Source PDF: all report pdf/[產業] 2027 Outlook_ 빈곤 속의 풍요 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 61
 Extraction status: ok
 
@@ -47717,7 +47717,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산 Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-11-25
 Pages: 4
 Extraction status: ok
 
@@ -47895,8 +47895,8 @@ Appendix
 ## Document 377: [產業] 디지털 자산Daily - 유안타증권
 
 Source PDF: all report pdf/[產業] 디지털 자산Daily - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 

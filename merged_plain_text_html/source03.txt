@@ -4910,8 +4910,8 @@ K200 선물
 ## Document 143: [投資] [QWER] 11월 3주차 - 사이클 하락기 대응 스크리닝 - 유안타증권
 
 Source PDF: all report pdf/[投資] [QWER] 11월 3주차 - 사이클 하락기 대응 스크리닝 - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 12
 Extraction status: ok
 
@@ -56671,8 +56671,8 @@ YoY 증가율(우)
 ## Document 499: [產業] 한한령 해제 기대감 관련 Comment - 키움증권
 
 Source PDF: all report pdf/[產業] 한한령 해제 기대감 관련 Comment - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -60227,7 +60227,7 @@ A. 업황 악화 효과를 무시한 것은 아니나, 반도체 호황 등 업�
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-30
+Date: 2026-11-23
 Pages: 4
 Extraction status: ok
 

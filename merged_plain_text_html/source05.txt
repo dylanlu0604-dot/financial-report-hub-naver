@@ -12299,7 +12299,7 @@ CD91일 무위험금리지표(KOFR)
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-12-04
 Pages: 1
 Extraction status: ok
 
@@ -25655,7 +25655,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 주간 금리·환율 전망 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-12-01
+Date: 2026-11-24
 Pages: 2
 Extraction status: ok
 
@@ -25707,7 +25707,7 @@ F4Q말
 
 Source PDF: all report pdf/[投資] 현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-25
+Date: 2026-11-23
 Pages: 12
 Extraction status: ok
 
@@ -48381,7 +48381,7 @@ DS INVESTMENT & SECURITIES
 
 Source PDF: all report pdf/[產業] 바텀 피싱 시기 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-11-23
 Pages: 21
 Extraction status: ok
 

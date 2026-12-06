@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 012: [債券] 2026년 ESG 채권시장 동향 점검 - 키움증권
 
 Source PDF: all report pdf/[債券] 2026년 ESG 채권시장 동향 점검 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 12
 Extraction status: ok
 
@@ -846,7 +846,7 @@ IRS(%) CRS(%) Spread(bp)
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-01
+Date: 2026-11-23
 Pages: 2
 Extraction status: ok
 
@@ -1036,7 +1036,7 @@ WTI 근월물($) 102.87  0.1% 3.4% 79.2%
 
 Source PDF: all report pdf/[債券] Weekly Credit Monitor - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-01
+Date: 2026-11-24
 Pages: 18
 Extraction status: ok
 
@@ -6931,8 +6931,8 @@ USD/CNH WTI    브렌트유
 ## Document 072: [投資] 11_20 달러, 안전자산 수요에 강보합 - 키움증권
 
 Source PDF: all report pdf/[投資] 11_20 달러, 안전자산 수요에 강보합 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -14495,8 +14495,8 @@ KOSPI
 ## Document 220: [投資] 신한 M.R.I_ AI 순환금융, 성장의 연료 vs 금융 취약고리 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 신한 M.R.I_ AI 순환금융, 성장의 연료 vs 금융 취약고리 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 10
 Extraction status: ok
 

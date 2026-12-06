@@ -5640,8 +5640,8 @@ USD/CNH WTI    브렌트유
 ## Document 117: [投資] [ETF Playbook] 체급보다 체력_ 잘 버티거나, 더 남기거나 - 하나증권
 
 Source PDF: all report pdf/[投資] [ETF Playbook] 체급보다 체력_ 잘 버티거나, 더 남기거나 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 34
 Extraction status: ok
 
@@ -13511,8 +13511,8 @@ Compliance Notice
 ## Document 223: [投資] 앤트로픽 IPO 대기 속 한한령 해제 기대감 부각 - 대신증권
 
 Source PDF: all report pdf/[投資] 앤트로픽 IPO 대기 속 한한령 해제 기대감 부각 - 대신증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -45172,8 +45172,8 @@ YoY 증가율(우)
 ## Document 495: [產業] 한·중 FTA 실질타결_ 엔터사 수혜 분석 - iM증권
 
 Source PDF: all report pdf/[產業] 한·중 FTA 실질타결_ 엔터사 수혜 분석 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-11-20
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -59730,7 +59730,7 @@ OCI홀딩스 193,600 +4.37 +18.19 +6.84 +10 +118 +105 +188 60LONGi Green Energy 
 
 Source PDF: all report pdf/[總經] Market Weekly Check ME up! - 다올투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-12-04
 Pages: 6
 Extraction status: ok
 
