@@ -23914,7 +23914,7 @@ ESG
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-12-01
 Pages: 1
 Extraction status: ok
 
@@ -25668,7 +25668,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] Weekly Amazon Beauty Check - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-02
+Date: 2026-11-25
 Pages: 10
 Extraction status: ok
 

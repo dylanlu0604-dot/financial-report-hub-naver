@@ -11624,7 +11624,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-12-07
 Pages: 8
 Extraction status: ok
 
@@ -17569,7 +17569,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 화수분전략 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-12-07
 Pages: 15
 Extraction status: ok
 
@@ -19008,7 +19008,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 27년 독일 국방예산_ 커지는 안보 투자 필요성 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-07
 Pages: 3
 Extraction status: ok
 
@@ -62212,7 +62212,7 @@ GDP 성장률
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-12-07
 Pages: 4
 Extraction status: ok
 

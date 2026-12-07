@@ -1089,7 +1089,7 @@ A. 국민소득 1/5 이상이 반도체 기업이익. GDP는 물론 주가도 �
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-12-01
 Pages: 2
 Extraction status: ok
 
@@ -20822,7 +20822,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-11-27
 Pages: 1
 Extraction status: ok
 
@@ -49198,7 +49198,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산 Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-11-25
+Date: 2026-11-27
 Pages: 4
 Extraction status: ok
 

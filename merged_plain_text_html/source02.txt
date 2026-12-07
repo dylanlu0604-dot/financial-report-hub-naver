@@ -64586,7 +64586,7 @@ OCI홀딩스 170,000 +0.29 -13.88 -15.84 +18 +99 -5 -253 60LONGi Green Energy CH
 
 Source PDF: all report pdf/[總經] Market Weekly Check ME up! - 다올투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-11-27
 Pages: 6
 Extraction status: ok
 

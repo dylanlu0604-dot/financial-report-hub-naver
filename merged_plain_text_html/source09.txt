@@ -33332,7 +33332,7 @@ AI 도입, 업무 재편
 
 Source PDF: all report pdf/[產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-12-01
 Pages: 7
 Extraction status: ok
 

@@ -3252,7 +3252,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[債券] Weekly Credit Monitor - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-12-01
 Pages: 18
 Extraction status: ok
 
@@ -14977,7 +14977,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-30
+Date: 2026-12-03
 Pages: 400
 Extraction status: ok
 
@@ -58165,7 +58165,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요 (로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-11-24
+Date: 2026-12-01
 Pages: 1
 Extraction status: ok
 

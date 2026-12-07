@@ -18774,7 +18774,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] THE GLOBAL 주간 증시 전략 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-27
+Date: 2026-12-07
 Pages: 3
 Extraction status: ok
 
@@ -22203,7 +22203,7 @@ CPI 정부 목표치 CPI 관리 하한선
 
 Source PDF: all report pdf/[投資] 현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다 - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-11-23
+Date: 2026-11-25
 Pages: 12
 Extraction status: ok
 
