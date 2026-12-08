@@ -10,8 +10,8 @@
       "translated": "[公司] [028260] 三星物產-由於半導體的涓滴效應，股利擴大和核電廠價值大幅增加 - iM 證券"
     },
     "https://www.shinhansec.com/siw/insights/research/list/view-popup.do": {
-      "source": "[產業] 신한 건설 Weekly(12월 1주차) - 신한투자증권",
-      "translated": "[產業] 新韓建設週刊（12月1日週） - 新韓投資證券"
+      "source": "[產業] 근황 업데이트 - 신한투자증권",
+      "translated": "[產業] 目前狀態更新 - 新韓投資證券"
     },
     "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%95%9C%ED%99%94%20%ED%95%84%EB%A6%AC%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%A4%91%ED%98%95%EC%83%81%EB%A5%99%ED%95%A8%28LSM%29%20%EC%88%98%EC%A3%BC.%20MASGA%20%ED%95%9C%EA%B1%B8%EC%9D%8C%20%EB%8D%94%20%EC%95%BD%EC%A7%84%20-%20DS%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
       "source": "[產業] 한화 필리조선소 중형상륙함(LSM) 수주. MASGA 한걸음 더 약진 - DS투자증권",
@@ -7100,6 +7100,202 @@
     "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%2012%EC%9B%94%20FOMC%20Preview_%20%EC%B6%94%EA%B0%80%20%EC%9D%B8%EC%83%81%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%84%20%EB%82%A8%EA%B2%A8%EB%91%98%EA%B9%8C%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
       "source": "[債券] 12월 FOMC Preview: 추가 인상 가능성을 남겨둘까 - 키움증권",
       "translated": "[債券] 12 月 FOMC 預覽：是否可能進一步升息？ - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5B%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%90%EC%82%B0%5D%2012%EC%9B%94_%20%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%90%EC%82%B0%20%EC%A0%95%EC%B1%85%20%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] [디지털자산] 12월: 디지털자산 정책 인사이트 - 한화투자증권",
+      "translated": "[產業] 【數位資產】12月：數位資產政策洞察 - 韓華投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2317%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EA%B8%88%EC%9C%B5%5D%20%EB%B3%80%EB%8F%99%EC%84%B1%EC%9D%84%20%EB%84%98%EC%96%B4%EC%84%9C%EB%8A%94%20%EC%95%88%EC%A0%95%EC%84%B1%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #17 (해설판) [금융] 변동성을 넘어서는 안정성 - 메리츠증권",
+      "translated": "[產業] 2027年展望#17（詮釋版）【金融】穩定超越波動 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2316%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EC%B2%A0%EA%B0%95_%EA%B8%88%EC%86%8D%5D%20Supply%20Matters%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #16 (해설판) [철강/금속] Supply Matters - 메리츠증권",
+      "translated": "[產業] 2027年展望#16（解釋版）[鋼鐵/金屬] 供應問題 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2315-1%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EB%B0%98%EB%8F%84%EC%B2%B4_%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%5D%20Prolonged%20Upcycle%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #15-1 (해설판) [반도체/디스플레이] Prolonged Upcycle - 메리츠증권",
+      "translated": "[產業] 2027 Outlook #15-1（解譯版）[半導體/顯示器] 延長升級週期 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2315-2%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5BIT%EC%86%8C%EC%9E%AC%EC%9E%A5%EB%B9%84%5D%20Prolonged%20Upcycle%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #15-2 (해설판) [IT소재장비] Prolonged Upcycle - 메리츠증권",
+      "translated": "[產業] 2027 年展望#15-2（說明）[IT 材料與設備] 延長升級週期 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2312%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EC%A0%9C%EC%95%BD_%EB%B0%94%EC%9D%B4%EC%98%A4%5D%20%EC%9E%AC%ED%8E%B8%EC%9D%98%20%EC%8B%9C%EB%8C%80%2C%20%EC%A6%9D%EB%AA%85%EC%9D%98%20%EA%B0%80%EC%B9%98%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #12 (해설판) [제약/바이오] 재편의 시대, 증명의 가치 - 메리츠증권",
+      "translated": "[產業] 2027年展望#12（解說版）【醫藥/生物】重組時代，證據價值 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2314%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%EC%9D%8C%EC%8B%9D%EB%A3%8C_%EC%9C%A0%ED%86%B5_%20%EA%B8%B0%EC%A0%80%EC%99%80%20%EA%B7%B9%EB%B3%B5%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #14 (해설판)음식료/유통: 기저와 극복 - 메리츠증권",
+      "translated": "[產業] 2027 年展望#14（評論）食品/分配：基礎和克服 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%2313%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EC%A0%84%EA%B8%B0%EC%A0%84%EC%9E%90_IT%EB%B6%80%ED%92%88%5D%20Conviction%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #13 (해설판) [전기전자/IT부품] Conviction - 메리츠증권",
+      "translated": "[產業] 2027年展望#13（解釋）[電氣/電子/IT零件] 信念 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%238%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%EC%A1%B0%EC%84%A0%5D%20%EC%A2%8B%EC%9D%80%20%EB%B0%B0%EB%8A%94%20%ED%92%8D%EB%9E%91%EC%9D%BC%20%EB%95%8C%20%EB%93%9C%EB%9F%AC%EB%82%9C%EB%8B%A4%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #8 (해설판) [조선] 좋은 배는 풍랑일 때 드러난다 - 메리츠증권",
+      "translated": "[產業] 2027年展望第8期（解說）[朝鮮] 暴風雨中顯露出好船 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%236%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%5B%ED%94%8C%EB%9E%AB%ED%8F%BC_%EA%B2%8C%EC%9E%84%5D%20%EB%B6%84%ED%99%94%EC%99%80%20%EC%88%98%EB%A0%B4_%202027%EB%85%84%20%EA%B8%B0%EC%97%85%EA%B0%80%EC%B9%98%EC%9D%98%20%EC%9E%AC%ED%8E%B8%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #6 (해설판) [플랫폼/게임] 분화와 수렴: 2027년 기업가치의 재편 - 메리츠증권",
+      "translated": "[產業] 2027年展望#6（解說版）【平台/遊戲】差異化與融合：2027年企業價值重組 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%20Outlook%20%237%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0_%20%ED%97%88%EB%8B%88%EB%AC%B8%EC%9D%B4%20%EB%81%9D%EB%82%98%EA%B3%A0%2C%20%ED%98%84%EC%8B%A4%EC%9D%B4%20%EC%99%94%EB%8B%A4%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027 Outlook #7 (해설판) 모빌리티: 허니문이 끝나고, 현실이 왔다 - 메리츠증권",
+      "translated": "[產業] 2027 Outlook #7（解譯版）移動性：蜜月結束，現實已經到來 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%98%84%EC%8B%A4%ED%99%94%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 현실화 - 대신증권",
+      "translated": "[產業] 讓它成為現實 - 大信證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%A6%AC%EC%B8%A0%20%EC%B2%B4%ED%81%AC%ED%8F%AC%EC%9D%B8%ED%8A%B8_%20%EB%B0%B0%EB%8B%B9%20%EC%95%88%EC%A0%95%EC%84%B1%EA%B3%BC%20%EC%A1%B0%EB%8B%AC%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 리츠 체크포인트: 배당 안정성과 조달 경쟁력 - 대신증권",
+      "translated": "[產業] REIT檢查站：股利穩定性與採購競爭力 - 大信證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%B2%A0%EA%B0%95%20Weekly%20-%20ATI%2C%20%EB%8B%88%EC%BC%88%EA%B3%84%20%EB%B6%84%EB%A7%90%ED%95%A9%EA%B8%88%20%EC%A6%9D%EC%84%A4%20%EA%B2%B0%EC%A0%95%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 철강 Weekly - ATI, 니켈계 분말합금 증설 결정 - 유진투자증권",
+      "translated": "[產業] 鋼鐵週刊-ATI決定擴大鎳基粉末合金產能 - 優進投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BESG%5D%20LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%2C%2030%EC%9D%BC%20%EC%95%88%20%EC%A0%84%EC%B2%B4%20%EC%9E%AC%EA%B0%9C%EA%B0%80%20%EC%A3%BC%EA%B0%80%20%EB%B3%80%EC%88%98%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] [ESG] LG에너지솔루션, 30일 안 전체 재개가 주가 변수 - 한화투자증권",
+      "translated": "[產業] 【ESG】LG能源解決方案，30天內全面復工是股價變量 - 韓華投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A2%85%EC%A0%84%EC%9D%80%20%EB%A9%80%EA%B3%A0%2C%20%EA%B5%B0%EB%B9%84%EC%A7%80%EC%B6%9C%20%ED%94%BC%ED%81%AC%EC%95%84%EC%9B%83%EC%9D%80%20%EB%8D%94%20%EB%A9%80%EB%8B%A4%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 종전은 멀고, 군비지출 피크아웃은 더 멀다 - 한화투자증권",
+      "translated": "[產業] 戰爭的結束還很遙遠，軍費的高峰期就更遠了。 - 韓華投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BCrypto%5D%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%2C%20%EC%88%98%EC%9A%94%20%EC%9C%84%EC%B6%95%EC%97%90%20%EB%B3%B4%EC%95%88%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EA%B0%80%EC%84%B8%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] [Crypto] 비트코인, 수요 위축에 보안 불확실성 가세 - 한화투자증권",
+      "translated": "[產業] [加密貨幣] 比特幣、安全不確定性加劇了需求萎縮 - 韓華投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2011%EC%9B%94%20%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%20%EC%88%98%EC%86%A1%EC%8B%A4%EC%A0%81_%20%EC%9D%B4%EB%8C%80%EB%A1%9C%EB%9D%BC%EB%A9%B4%201%EB%B6%84%EA%B8%B0%20%EB%8C%80%EB%B0%95%EC%9E%85%EB%8B%88%EB%8B%A4%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 11월 인천공항 수송실적: 이대로라면 1분기 대박입니다 - 하나증권",
+      "translated": "[產業] 仁川機場11月運輸表現：照這樣下去，第一季將是重頭戲 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20BAAJA%2C%205%EC%B0%A8%20%EA%B5%AD%EA%B0%80%EC%B2%A0%EB%8F%84%EB%A7%9D%20%EC%88%98%ED%98%9C%20%EB%B6%84%EC%84%9D%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] BAAJA, 5차 국가철도망 수혜 분석 - 하나증권",
+      "translated": "[產業] BAAJA，第五次全國鐵路網效益分析 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Aviation%20Industry%20-%2011%EC%9B%94%20%ED%95%AD%EA%B3%B5%20%EB%8D%B0%EC%9D%B4%ED%84%B0_%20%EB%B9%84%EC%88%98%EA%B8%B0%EC%97%90%EB%8F%84%20%EA%B2%AC%EC%A1%B0%ED%95%9C%20%EC%88%98%EC%9A%94%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] Aviation Industry - 11월 항공 데이터: 비수기에도 견조한 수요 - 유진투자증권",
+      "translated": "[產業] 航空業-11月航空數據：淡季需求依然強勁 - 優進投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%99%84%EC%84%B1%EC%B0%A8%20%EC%A7%80%EC%97%AD%EB%B3%84%20%ED%8C%90%EB%A7%A4%20%EB%8F%99%ED%96%A5%282026%EB%85%84%2011%EC%9B%94%29_%20%EB%90%98%EC%B0%BE%EC%9D%80%20%EC%83%9D%EC%82%B0%2C%20%EC%9D%B4%EC%A0%9C%20%EC%8B%A0%EC%B0%A8%EC%9D%98%20%EC%8B%9C%EA%B0%84%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 완성차 지역별 판매 동향(2026년 11월): 되찾은 생산, 이제 신차의 시간 - 하나증권",
+      "translated": "[產業] 按地區劃分的整車銷售趨勢（2026 年 11 月）：生產恢復，現在是新車上市的時候了 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%99%A9%EA%B8%88%EA%B8%B0%EC%9D%98%20%EB%AF%B8%EA%B5%AD%20%EC%A0%84%EB%A0%A5%EC%8B%9C%EC%9E%A5%20%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8%B0%28feat.%20BAAJA%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 황금기의 미국 전력시장 톺아보기(feat. BAAJA) - 유진투자증권",
+      "translated": "[產業] 看看美國電力市場的黃金時代 (feat. BAAJA) - 優進投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A3%BC%EA%B0%80%EB%88%84%EB%A5%B4%EA%B8%B0%EB%B0%A9%EC%A7%80%EB%B2%95%20%ED%86%B5%EA%B3%BC%2C%20%EC%96%B4%EB%96%A4%20%EC%A7%80%EC%A3%BC%ED%9A%8C%EC%82%AC%EB%A5%BC%20%EB%B3%BC%EA%B9%8C_%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 주가누르기방지법 통과, 어떤 지주회사를 볼까? - 키움증권",
+      "translated": "[產業] 股價壓制防治法通過，我們該看什麼樣的控股公司？ - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%99%94%EC%9E%A5%ED%92%88%20%EC%88%98%EC%B6%9C_%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%84%B1%EC%9E%A5%20%EA%B0%80%EC%86%8D%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 화장품 수출: 하반기 성장 가속 - 키움증권",
+      "translated": "[產業] 化妝品出口：下半年增速加快 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%EB%85%84%2C%20%EC%88%98%EC%A3%BC%EC%9D%98%20%EC%96%91%EB%B3%B4%EB%8B%A4%EB%8A%94%20%EA%B5%AC%EC%84%B1%EC%9D%B4%20%EC%A4%91%EC%9A%94%ED%95%B4%EC%A7%80%EB%8A%94%20%ED%95%B4%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] 2027년, 수주의 양보다는 구성이 중요해지는 해 - IBK투자증권",
+      "translated": "[產業] 2027年是訂單組成變得比數量更重要的一年。 - IBK 投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BAI%20Money%20Map%2007%5D%20%EB%8D%94%20%EA%B0%80%ED%8C%94%EB%9D%BC%EC%A7%80%EB%8A%94%20AI%20%EB%A7%88%EB%9D%BC%ED%86%A4_%20%EB%B9%85%ED%85%8C%ED%81%AC%20%ED%98%84%EA%B8%88%ED%9D%90%EB%A6%84%20%EC%97%AD%EC%A0%84%20%ED%98%84%EC%8B%A4%ED%99%94%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[產業] [AI Money Map 07] 더 가팔라지는 AI 마라톤: 빅테크 현금흐름 역전 현실화 - IBK투자증권",
+      "translated": "[產業] 【AI金錢地圖07】AI馬拉松愈演愈烈：科技巨頭現金流逆轉成為現實 - IBK 投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%202027%20Outlook%20%235%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20Show%20Me%20the%20Money%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 2027 Outlook #5 (해설판) Show Me the Money - 메리츠증권",
+      "translated": "[投資] 2027 年展望#5（解釋）給我看錢 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%202027%20Outlook%20%234%20%28%ED%95%B4%EC%84%A4%ED%8C%90%29%20%EC%8B%A0%ED%9D%A5%EA%B5%AD%20%EC%A0%84%EB%A7%9D_%20isolation%20-%20%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 2027 Outlook #4 (해설판) 신흥국 전망: isolation - 메리츠증권",
+      "translated": "[投資] 2027 年展望#4（詮釋版）新興市場展望：孤立 - Meritz 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20AI%20%EC%95%85%EC%9E%AC%EC%99%80%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%20%EC%9D%B4%EC%8A%88%20%ED%98%BC%EC%9E%AC%2C%20%EB%B0%A9%ED%96%A5%EC%84%B1%20%ED%83%90%EC%83%89%20%EA%B5%AD%EB%A9%B4%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] AI 악재와 사이버 보안 이슈 혼재, 방향성 탐색 국면 - 대신증권",
+      "translated": "[投資] AI壞消息和網路安全問題混雜，方向搜尋階段 - 大信證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EB%8F%84%EC%A0%84%EB%B0%9B%EB%8A%94%20AI%20Capex%20%EC%B9%98%ED%82%A8%EA%B2%8C%EC%9E%84%20%EB%85%BC%EB%A6%AC%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 도전받는 AI Capex 치킨게임 논리 - 신한투자증권",
+      "translated": "[投資] 挑戰AI資本支出吃雞遊戲邏輯 - 新韓投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B2027%EB%85%84%20%EC%97%B0%EA%B0%84%EC%A0%84%EB%A7%9D%5D%20Peak%20And%20Beyond%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [2027년 연간전망] Peak And Beyond - 유진투자증권",
+      "translated": "[投資] 【2027年度展望】巔峰及未來 - 優進投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EC%96%91%EC%9E%90%EC%97%90%EC%84%9C%20%EB%B3%B4%EC%95%88%2C%20%EC%A0%84%EB%A0%A5%EB%A7%9D%EA%B9%8C%EC%A7%80%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%85%8C%EB%A7%88%EC%97%90%20%EC%A3%BC%EB%AA%A9%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 양자에서 보안, 전력망까지 인프라 테마에 주목 - 유진투자증권",
+      "translated": "[投資] 關注從量子到安全到電網的基礎設施主題 - 優進投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BETF%20Spectrum%5D%20CES%EB%8A%94%20%EC%98%88%EA%B3%A0%ED%8E%B8%2C%20%EB%B3%B8%ED%8E%B8%EC%9D%80%20%EA%B0%9C%EB%A7%89%20%ED%9B%84%EB%B6%80%ED%84%B0%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [ETF Spectrum] CES는 예고편, 본편은 개막 후부터 - 유안타증권",
+      "translated": "[投資] 【ETF Spectrum】CES是預告片，開幕後故事才開始 - 元大證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20Peak-Out%EC%9D%98%20%EB%91%90%20%EB%8B%A8%EC%84%9C%2C%20%EB%AF%B8%EA%B5%AD%20%EC%9B%90%EC%9C%A0%20%EC%8B%9C%ED%99%A9%EA%B3%BC%20%EA%B4%80%EC%84%B8%20%EC%9E%AC%EB%B6%80%EA%B3%BC%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] Peak-Out의 두 단서, 미국 원유 시황과 관세 재부과 - 유안타증권",
+      "translated": "[投資] 見頂的兩條線索：美國原油市場狀況與重新徵收關稅 - 元大證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EC%A4%91%EA%B5%AD%EC%9D%80%20%EC%A7%80%EA%B8%88%5D%2012%EC%9B%94%20%EC%A0%95%EC%B9%98%EA%B5%AD%ED%9A%8C%EC%9D%98_%20%E2%80%98%EC%95%88%EC%A0%95%E2%80%99%20%EC%A0%9C%EC%9D%BC%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [중국은 지금] 12월 정치국회의: ‘안정’ 제일 - 키움증권",
+      "translated": "[投資] 【今日中國】12月中央政治局會議：「穩」第一 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BDigital%20Issue%20Focus%5D%20%EC%B5%9C%EA%B7%BC%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EA%B8%89%EB%9D%BD%EC%97%90%20%EB%8D%98%EC%A0%B8%EB%B3%B4%EB%8A%94%20%EC%84%B8%20%EA%B0%80%EC%A7%80%20%EC%A7%88%EB%AC%B8%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [Digital Issue Focus] 최근 비트코인 급락에 던져보는 세 가지 질문 - 키움증권",
+      "translated": "[投資] 【數位問題聚焦】關於近期比特幣暴跌的三個問題 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_08%2C%20AI%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80%EC%B9%98%EA%B0%80%20%EB%82%AE%EC%95%84%EC%A7%80%EA%B3%A0%20%EC%9E%88%EC%A7%80%EB%A7%8C%2C%20%EC%9D%B4%EB%AF%B8%20%EC%A3%BC%EA%B0%80%EB%8A%94%20%EA%B7%B8%20%EC%9D%B4%EC%83%81%EC%9D%84%20%EB%B0%98%EC%98%81%20%EC%A4%91%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 12/08, AI 성장 기대치가 낮아지고 있지만, 이미 주가는 그 이상을 반영 중 - 키움증권",
+      "translated": "[投資] 12/08，人工智慧成長預期正在降低，但股價已經反映了這些預期 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BIBKS%20Daily%5D%20Start%20with%20IBKS%282026.12.08%29%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%20%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%EB%A7%A4%EB%8F%84%EC%84%B8%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [IBKS Daily] Start with IBKS(2026.12.08) 코스피, 외국인· 기관 동반 매도세 - IBK투자증권",
+      "translated": "[投資] 【IBKS日報】從IBKS（2026.12.08）KOSPI開始，向外國人和機構出售稅收 - IBK 投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EB%89%B4%20ETF%20%EB%9D%BC%EC%9D%B8%20%EC%97%85%20_%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20AI%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%2C%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%2B%EC%B1%84%EA%B6%8C%20%EB%93%B1%20ETF%205%EC%A2%85%20%EC%83%81%EC%9E%A5%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 뉴 ETF 라인 업 : 글로벌 AI파운드리, 美반도체 커버드콜, 마이크론커버드콜+채권 등 ETF 5종 상장 - 키움증권",
+      "translated": "[投資] 新ETF陣容：5支ETF上市，包括Global AI Foundry、US Semiconductor Covered Call、Micron Covered Call + Bonds - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BGlobal%20ETF%5D%20ETF%20%ED%8A%B8%EB%A0%8C%EB%93%9C%20%26%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4_%20%EB%AA%A9%EC%9A%94%EC%9D%BC%EC%97%90%20%EA%B0%80%EB%8A%A0%ED%95%A0%20%EB%B0%98%EB%93%B1%20%EA%B8%B0%EB%8C%80%EC%9D%98%20%EC%9C%A0%ED%9A%A8%EC%84%B1%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [Global ETF] ETF 트렌드 & 포트폴리오: 목요일에 가늠할 반등 기대의 유효성 - 하나증권",
+      "translated": "[投資] [全球ETF] ETF趨勢與投資組合：反彈預期的有效性將於週四評估 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EC%8B%A0%ED%9D%A5%EA%B5%AD%20%EC%A0%84%EB%9E%B5%5D%20%EC%9D%B8%EB%8F%84%2C%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%2050bp%20%EC%9D%B8%EC%83%81%20%EB%B0%B0%EA%B2%BD%EA%B3%BC%20%ED%96%A5%ED%9B%84%20%EC%A0%84%EB%A7%9D%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [신흥국 전략] 인도, 기준금리 50bp 인상 배경과 향후 전망 - 하나증권",
+      "translated": "[投資] 【新興市場策略】印度基礎利率上調50bp的背景與未來展望 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_08%20%EB%8B%AC%EB%9F%AC%2C%20%EA%B8%88%EB%A6%AC%20%ED%95%98%EB%9D%BD%20%EC%86%8D%20%EC%95%BD%EC%84%B8%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] 12/08 달러, 금리 하락 속 약세 - 키움증권",
+      "translated": "[投資] 12/08 美元因利率下降而走軟 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EB%AF%B8%EA%B5%AD%EC%9D%80%20%EC%A7%80%EA%B8%88%5D%20AI%EA%B0%80%20%EB%B0%94%EA%BE%BC%20%EC%95%94%ED%98%B8%EC%9D%98%20%EA%B8%B0%EB%8C%80%EC%88%98%EB%AA%85%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[投資] [미국은 지금] AI가 바꾼 암호의 기대수명 - 키움증권",
+      "translated": "[投資] [美國現在] AI改變密碼的壽命 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%201%2C200%EC%9B%90%EB%8C%80%EB%A1%9C%20%EB%8B%AC%EB%A0%A4%EA%B0%80%EA%B3%A0%20%EC%9E%88%EB%8A%94%20%EB%8B%AC%EB%9F%AC-%EC%9B%90%20%ED%99%98%EC%9C%A8%20-%20iM%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[總經] 1,200원대로 달려가고 있는 달러-원 환율 - iM증권",
+      "translated": "[總經] 美元兌韓元匯率徘徊在1200韓元左右。 - iM 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%2012_08%2C%20Kiwoom%20Morning%20Letter%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[總經] 12/08, Kiwoom Morning Letter - 키움증권",
+      "translated": "[總經] 12/08，Kiwoom 晨報 - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%28Macro%20Snapshot%29%20%EB%AF%B8%EA%B5%AD%20%EC%98%88%EC%82%B0%EC%95%88%20%ED%98%91%EC%83%81%2C%20%EC%A4%91%EB%8F%99%20%EB%A6%AC%EC%8A%A4%ED%81%AC%EC%9D%98%20%EB%B3%80%EA%B3%A1%EC%A0%90%20%EB%90%A0%EA%B9%8C%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[總經] (Macro Snapshot) 미국 예산안 협상, 중동 리스크의 변곡점 될까 - 키움증권",
+      "translated": "[總經] （宏觀快訊）美國預算談判會成為中東風險轉折點嗎？ - Kiwoom 證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EB%AF%B8%EA%B5%AD%20%EC%9E%84%EC%8B%9C%EC%98%88%EC%82%B0%20%EB%A7%8C%EB%A3%8C%20%EC%9E%84%EB%B0%95%2C%20%EA%B3%A0%EA%B0%9C%EB%A5%BC%20%EB%93%9C%EB%8A%94%20%EC%9E%AC%EC%A0%95%20%EB%A6%AC%EC%8A%A4%ED%81%AC%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[總經] 미국 임시예산 만료 임박, 고개를 드는 재정 리스크 - 신한투자증권",
+      "translated": "[總經] 隨著美國中期預算即將到期，財政風險凸顯。 - 新韓投資證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%5B12%EC%9B%94%5D%20%E2%80%9812%EA%B0%9C%EC%9B%94%20%EC%84%A0%ED%96%89%E2%80%99%20%EC%A7%80%ED%91%9C%EC%9D%98%20%ED%95%A8%EC%A0%95%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[債券] [12월] ‘12개월 선행’ 지표의 함정 - 하나증권",
+      "translated": "[債券] 【12月】「12個月領先」指標的陷阱 - 韓亞證券"
+    },
+    "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.08%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf": {
+      "source": "[債券] 채권 Daily (2026.12.08) - 유안타증권",
+      "translated": "[債券] 債券日報 (2026.12.08) - 元大證券"
     }
   }
 }
