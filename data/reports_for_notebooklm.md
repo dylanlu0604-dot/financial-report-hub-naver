@@ -1,12 +1,272 @@
 # 📊 最新財經報告總覽
 
+### [公司] [005930] 삼성전자 - 4Q26 실적 기대치 하회 예상 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%85%AC%E5%8F%B8%5D%20%5B005930%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20-%204Q26%20%EC%8B%A4%EC%A0%81%20%EA%B8%B0%EB%8C%80%EC%B9%98%20%ED%95%98%ED%9A%8C%20%EC%98%88%EC%83%81%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 공급망의 틈새, 볕이 드는 자리 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 53 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EA%B3%B5%EA%B8%89%EB%A7%9D%EC%9D%98%20%ED%8B%88%EC%83%88%2C%20%EB%B3%95%EC%9D%B4%20%EB%93%9C%EB%8A%94%20%EC%9E%90%EB%A6%AC%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 11월 여수신: 조달 포트폴리오의 악화가 문제 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2011%EC%9B%94%20%EC%97%AC%EC%88%98%EC%8B%A0_%20%EC%A1%B0%EB%8B%AC%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EC%9D%98%20%EC%95%85%ED%99%94%EA%B0%80%20%EB%AC%B8%EC%A0%9C%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] Micron 실적 발표에서 주목할 점 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 30 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Micron%20%EC%8B%A4%EC%A0%81%20%EB%B0%9C%ED%91%9C%EC%97%90%EC%84%9C%20%EC%A3%BC%EB%AA%A9%ED%95%A0%20%EC%A0%90%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] K-DEX 참관기: 드론 방어는 결국 시간의 문제 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20K-DEX%20%EC%B0%B8%EA%B4%80%EA%B8%B0_%20%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EC%96%B4%EB%8A%94%20%EA%B2%B0%EA%B5%AD%20%EC%8B%9C%EA%B0%84%EC%9D%98%20%EB%AC%B8%EC%A0%9C%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 10월 전력통계월보: 낮은 SMP에도 방심은 금물 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2010%EC%9B%94%20%EC%A0%84%EB%A0%A5%ED%86%B5%EA%B3%84%EC%9B%94%EB%B3%B4_%20%EB%82%AE%EC%9D%80%20SMP%EC%97%90%EB%8F%84%20%EB%B0%A9%EC%8B%AC%EC%9D%80%20%EA%B8%88%EB%AC%BC%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] TGA 2026 리뷰: 시프트업 신작 3종 공개 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20TGA%202026%20%EB%A6%AC%EB%B7%B0_%20%EC%8B%9C%ED%94%84%ED%8A%B8%EC%97%85%20%EC%8B%A0%EC%9E%91%203%EC%A2%85%20%EA%B3%B5%EA%B0%9C%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] Nscale 사태: AI 인프라 투자 과정에서 발생한 금융 병목 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Nscale%20%EC%82%AC%ED%83%9C_%20AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C%20%EB%B0%9C%EC%83%9D%ED%95%9C%20%EA%B8%88%EC%9C%B5%20%EB%B3%91%EB%AA%A9%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 2027년 상반기 유가 저점 형성 가능성에 대비 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 28 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%EB%85%84%20%EC%83%81%EB%B0%98%EA%B8%B0%20%EC%9C%A0%EA%B0%80%20%EC%A0%80%EC%A0%90%20%ED%98%95%EC%84%B1%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20%EB%8C%80%EB%B9%84%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 디지털자산 Weekly 2026.12.11 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%90%EC%82%B0%20Weekly%202026.12.11%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] ‘Diversify EU’ 법안의 시사점 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 29 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%E2%80%98Diversify%20EU%E2%80%99%20%EB%B2%95%EC%95%88%EC%9D%98%20%EC%8B%9C%EC%82%AC%EC%A0%90%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 중국 중앙경제공작회의, 철강 수급 개선은 아직 일러 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 16 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A4%91%EA%B5%AD%20%EC%A4%91%EC%95%99%EA%B2%BD%EC%A0%9C%EA%B3%B5%EC%9E%91%ED%9A%8C%EC%9D%98%2C%20%EC%B2%A0%EA%B0%95%20%EC%88%98%EA%B8%89%20%EA%B0%9C%EC%84%A0%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%9D%BC%EB%9F%AC%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 다소 과민반응한 주가. PBR 0.6배 지지선 역할 기대 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%8B%A4%EC%86%8C%20%EA%B3%BC%EB%AF%BC%EB%B0%98%EC%9D%91%ED%95%9C%20%EC%A3%BC%EA%B0%80.%20PBR%200.6%EB%B0%B0%20%EC%A7%80%EC%A7%80%EC%84%A0%20%EC%97%AD%ED%95%A0%20%EA%B8%B0%EB%8C%80%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 오리온 11월 실적 Re 및 주가 반등 요건 고찰 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%98%A4%EB%A6%AC%EC%98%A8%2011%EC%9B%94%20%EC%8B%A4%EC%A0%81%20Re%20%EB%B0%8F%20%EC%A3%BC%EA%B0%80%20%EB%B0%98%EB%93%B1%20%EC%9A%94%EA%B1%B4%20%EA%B3%A0%EC%B0%B0%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [유안타이슈테마] 영구자석 - 유안타증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5B%EC%9C%A0%EC%95%88%ED%83%80%EC%9D%B4%EC%8A%88%ED%85%8C%EB%A7%88%5D%20%EC%98%81%EA%B5%AC%EC%9E%90%EC%84%9D%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 신한 건설 Weekly (12월 3주차) - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 未知 頁
+[📥 查看報告](https://www.shinhansec.com/siw/insights/research/list/view-popup.do)
+
+### [產業] 현대모비스 주식매수청구기한 임박 - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 24 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EC%A3%BC%EC%8B%9D%EB%A7%A4%EC%88%98%EC%B2%AD%EA%B5%AC%EA%B8%B0%ED%95%9C%20%EC%9E%84%EB%B0%95%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [Telecom Weekly] 미 연방통신위원회(FCC), 7GHz 주파수 경매 추진 - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BTelecom%20Weekly%5D%20%EB%AF%B8%20%EC%97%B0%EB%B0%A9%ED%86%B5%EC%8B%A0%EC%9C%84%EC%9B%90%ED%9A%8C%28FCC%29%2C%207GHz%20%EC%A3%BC%ED%8C%8C%EC%88%98%20%EA%B2%BD%EB%A7%A4%20%EC%B6%94%EC%A7%84%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] K-DEX가 남기고 간 것들 - DS투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20K-DEX%EA%B0%80%20%EB%82%A8%EA%B8%B0%EA%B3%A0%20%EA%B0%84%20%EA%B2%83%EB%93%A4%20-%20DS%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] ERCOT 감사보고서 제출, IT와 그리드의 온도 맞추기 - DS투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 19 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20ERCOT%20%EA%B0%90%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%A0%9C%EC%B6%9C%2C%20IT%EC%99%80%20%EA%B7%B8%EB%A6%AC%EB%93%9C%EC%9D%98%20%EC%98%A8%EB%8F%84%20%EB%A7%9E%EC%B6%94%EA%B8%B0%20-%20DS%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 중동을 넘어서는 중동 자본 - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A4%91%EB%8F%99%EC%9D%84%20%EB%84%98%EC%96%B4%EC%84%9C%EB%8A%94%20%EC%A4%91%EB%8F%99%20%EC%9E%90%EB%B3%B8%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] Re-NEWable Weekly [12월 3주차] - 교보증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Re-NEWable%20Weekly%20%5B12%EC%9B%94%203%EC%A3%BC%EC%B0%A8%5D%20-%20%EA%B5%90%EB%B3%B4%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] Next Energy(Power & Battery Weekly) - 스페이스X가 쏘아 올린 작은 공, LNG - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Next%20Energy%28Power%20%26%20Battery%20Weekly%29%20-%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%EA%B0%80%20%EC%8F%98%EC%95%84%20%EC%98%AC%EB%A6%B0%20%EC%9E%91%EC%9D%80%20%EA%B3%B5%2C%20LNG%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 키움 엔터테인먼트 Weekly: 12월3주차 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%82%A4%EC%9B%80%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%20Weekly_%2012%EC%9B%943%EC%A3%BC%EC%B0%A8%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 소 잃기 전, 분주한 외양간 고치기 - SK증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%86%8C%20%EC%9E%83%EA%B8%B0%20%EC%A0%84%2C%20%EB%B6%84%EC%A3%BC%ED%95%9C%20%EC%99%B8%EC%96%91%EA%B0%84%20%EA%B3%A0%EC%B9%98%EA%B8%B0%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [유안타이슈테마] 다기능 스마트 로봇 시장 확대 - 유안타증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5B%EC%9C%A0%EC%95%88%ED%83%80%EC%9D%B4%EC%8A%88%ED%85%8C%EB%A7%88%5D%20%EB%8B%A4%EA%B8%B0%EB%8A%A5%20%EC%8A%A4%EB%A7%88%ED%8A%B8%20%EB%A1%9C%EB%B4%87%20%EC%8B%9C%EC%9E%A5%20%ED%99%95%EB%8C%80%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 한수위: FY27 NDAA 협상안, 최악은 면했으나 모멘텀은 제한적 - SK증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%95%9C%EC%88%98%EC%9C%84_%20FY27%20NDAA%20%ED%98%91%EC%83%81%EC%95%88%2C%20%EC%B5%9C%EC%95%85%EC%9D%80%20%EB%A9%B4%ED%96%88%EC%9C%BC%EB%82%98%20%EB%AA%A8%EB%A9%98%ED%85%80%EC%9D%80%20%EC%A0%9C%ED%95%9C%EC%A0%81%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] Kiwoom Healthcare 종합정리 (12/14) - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 18 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Kiwoom%20Healthcare%20%EC%A2%85%ED%95%A9%EC%A0%95%EB%A6%AC%20%2812_14%29%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 키움 음식료 Weekly (12/14) - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%82%A4%EC%9B%80%20%EC%9D%8C%EC%8B%9D%EB%A3%8C%20Weekly%20%2812_14%29%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 기름뿜뿜 Weekly: AIDC BTM 발전의 숨겨진 수혜, 탄소섬유 (feat. 효성첨단소재 ) - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 35 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EA%B8%B0%EB%A6%84%EB%BF%9C%EB%BF%9C%20Weekly_%20AIDC%20BTM%20%EB%B0%9C%EC%A0%84%EC%9D%98%20%EC%88%A8%EA%B2%A8%EC%A7%84%20%EC%88%98%ED%98%9C%2C%20%ED%83%84%EC%86%8C%EC%84%AC%EC%9C%A0%20%28feat.%20%ED%9A%A8%EC%84%B1%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC%20%29%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] Kiwoom ETF Weekly (12/14) - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20Kiwoom%20ETF%20Weekly%20%2812_14%29%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [급락 코멘트] 딥밸류의 이유, 탄력적 반등의 조건 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EA%B8%89%EB%9D%BD%20%EC%BD%94%EB%A9%98%ED%8A%B8%5D%20%EB%94%A5%EB%B0%B8%EB%A5%98%EC%9D%98%20%EC%9D%B4%EC%9C%A0%2C%20%ED%83%84%EB%A0%A5%EC%A0%81%20%EB%B0%98%EB%93%B1%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [주간 파생시황] 2026년 12월 7일~10일 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EC%A3%BC%EA%B0%84%20%ED%8C%8C%EC%83%9D%EC%8B%9C%ED%99%A9%5D%202026%EB%85%84%2012%EC%9B%94%207%EC%9D%BC~10%EC%9D%BC%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BQuant%20Comment%5D%20%EA%B5%AD%EB%82%B4%EC%99%B8%20%EC%A3%BC%EA%B0%84%20%EC%9D%B4%EC%9D%B5%20%EB%8F%99%ED%96%A5%20%EC%B2%B4%ED%81%AC%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 화수분전략 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 15 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%ED%99%94%EC%88%98%EB%B6%84%EC%A0%84%EB%9E%B5%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [New K-ETF] 미국 AI광통신 TOP2+ - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BNew%20K-ETF%5D%20%EB%AF%B8%EA%B5%AD%20AI%EA%B4%91%ED%86%B5%EC%8B%A0%20TOP2%2B%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [마켓 준클리] 흔들리는 AI 내러티브와 연준의 긴축 - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 11 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EB%A7%88%EC%BC%93%20%EC%A4%80%ED%81%B4%EB%A6%AC%5D%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20AI%20%EB%82%B4%EB%9F%AC%ED%8B%B0%EB%B8%8C%EC%99%80%20%EC%97%B0%EC%A4%80%EC%9D%98%20%EA%B8%B4%EC%B6%95%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [New K-ETF] 액티브: 코스피200 커버드콜, 29-12 만기매칭 회사채 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BNew%20K-ETF%5D%20%EC%95%A1%ED%8B%B0%EB%B8%8C_%20%EC%BD%94%EC%8A%A4%ED%94%BC200%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%2C%2029-12%20%EB%A7%8C%EA%B8%B0%EB%A7%A4%EC%B9%AD%20%ED%9A%8C%EC%82%AC%EC%B1%84%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [New K-ETF] 코스피 액티브 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BNew%20K-ETF%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%A1%ED%8B%B0%EB%B8%8C%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] ETF Catch-up AI가 다시 쓰는 사이버보안 성장 스토리 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20ETF%20Catch-up%20AI%EA%B0%80%20%EB%8B%A4%EC%8B%9C%20%EC%93%B0%EB%8A%94%20%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88%20%EC%84%B1%EC%9E%A5%20%EC%8A%A4%ED%86%A0%EB%A6%AC%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] China Focus-속도보다 방향 - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20China%20Focus-%EC%86%8D%EB%8F%84%EB%B3%B4%EB%8B%A4%20%EB%B0%A9%ED%96%A5%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] Tech&Stock Weekly: 기업의 AI모델 전환 쉬워져도 앤트로픽 우위 강화 - 하나증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20Tech%26Stock%20Weekly_%20%EA%B8%B0%EC%97%85%EC%9D%98%20AI%EB%AA%A8%EB%8D%B8%20%EC%A0%84%ED%99%98%20%EC%89%AC%EC%9B%8C%EC%A0%B8%EB%8F%84%20%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%9A%B0%EC%9C%84%20%EA%B0%95%ED%99%94%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [IBKS Daily] Start with IBKS(2026.12.14) AI 투자 자금난 우려 재점화에 다시 매도 사이드카 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BIBKS%20Daily%5D%20Start%20with%20IBKS%282026.12.14%29%20AI%20%ED%88%AC%EC%9E%90%20%EC%9E%90%EA%B8%88%EB%82%9C%20%EC%9A%B0%EB%A0%A4%20%EC%9E%AC%EC%A0%90%ED%99%94%EC%97%90%20%EB%8B%A4%EC%8B%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 국제유가, 앞서가는 종전 기대 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80%2C%20%EC%95%9E%EC%84%9C%EA%B0%80%EB%8A%94%20%EC%A2%85%EC%A0%84%20%EA%B8%B0%EB%8C%80%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 12/14 Commodity Weekly - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_14%20Commodity%20Weekly%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 12/14, Kiwoom Weekly_낮아진 역치, 회복의 재료 찾기 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_14%2C%20Kiwoom%20Weekly_%EB%82%AE%EC%95%84%EC%A7%84%20%EC%97%AD%EC%B9%98%2C%20%ED%9A%8C%EB%B3%B5%EC%9D%98%20%EC%9E%AC%EB%A3%8C%20%EC%B0%BE%EA%B8%B0%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 12/14 달러, 유가 급락 속 약세 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_14%20%EB%8B%AC%EB%9F%AC%2C%20%EC%9C%A0%EA%B0%80%20%EA%B8%89%EB%9D%BD%20%EC%86%8D%20%EC%95%BD%EC%84%B8%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [중국은 지금] 26년 중앙경제공작회의: 안정 속 전환 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B%EC%A4%91%EA%B5%AD%EC%9D%80%20%EC%A7%80%EA%B8%88%5D%2026%EB%85%84%20%EC%A4%91%EC%95%99%EA%B2%BD%EC%A0%9C%EA%B3%B5%EC%9E%91%ED%9A%8C%EC%9D%98_%20%EC%95%88%EC%A0%95%20%EC%86%8D%20%EC%A0%84%ED%99%98%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 키움 글로벌 키차트(12월 2주) - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%ED%82%A4%EC%9B%80%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%82%A4%EC%B0%A8%ED%8A%B8%2812%EC%9B%94%202%EC%A3%BC%29%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] Weekly Guide Book(2026/12/11) 긴축 경계 속 AI 변동성 확대 - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 28 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20Weekly%20Guide%20Book%282026_12_11%29%20%EA%B8%B4%EC%B6%95%20%EA%B2%BD%EA%B3%84%20%EC%86%8D%20AI%20%EB%B3%80%EB%8F%99%EC%84%B1%20%ED%99%95%EB%8C%80%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 4.1%의 속사정 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 13 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%204.1%25%EC%9D%98%20%EC%86%8D%EC%82%AC%EC%A0%95%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 12/14, Kiwoom Morning Letter - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%2012_14%2C%20Kiwoom%20Morning%20Letter%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] (Macro Snapshot) 유가 안정과 연준의 긴축 경로 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%28Macro%20Snapshot%29%20%EC%9C%A0%EA%B0%80%20%EC%95%88%EC%A0%95%EA%B3%BC%20%EC%97%B0%EC%A4%80%EC%9D%98%20%EA%B8%B4%EC%B6%95%20%EA%B2%BD%EB%A1%9C%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 유가 급락, 달러 강세를 제어할 변수 - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EC%9C%A0%EA%B0%80%20%EA%B8%89%EB%9D%BD%2C%20%EB%8B%AC%EB%9F%AC%20%EA%B0%95%EC%84%B8%EB%A5%BC%20%EC%A0%9C%EC%96%B4%ED%95%A0%20%EB%B3%80%EC%88%98%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 20 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%ED%9A%8C%EC%83%89%20%EC%BD%94%EB%BF%94%EC%86%8C%2C%20%ED%95%98%EC%9D%B4%ED%8D%BC%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%9F%AC%20%EB%B6%80%EC%99%B8%20%EB%B6%80%EC%B1%84%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 신한 Econ Check-up - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EC%8B%A0%ED%95%9C%20Econ%20Check-up%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 신한 FX Check-up - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EC%8B%A0%ED%95%9C%20FX%20Check-up%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] [FI Weekly] Warsh는 무엇으로 금융여건을 판단하나 - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 17 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%5BFI%20Weekly%5D%20Warsh%EB%8A%94%20%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C%20%EA%B8%88%EC%9C%B5%EC%97%AC%EA%B1%B4%EC%9D%84%20%ED%8C%90%EB%8B%A8%ED%95%98%EB%82%98%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 두산그룹, 회복과 과제 : 두산퓨얼셀과 두산로보틱스, 성장 및 자금 여력 - 유안타증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 26 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EB%91%90%EC%82%B0%EA%B7%B8%EB%A3%B9%2C%20%ED%9A%8C%EB%B3%B5%EA%B3%BC%20%EA%B3%BC%EC%A0%9C%20_%20%EB%91%90%EC%82%B0%ED%93%A8%EC%96%BC%EC%85%80%EA%B3%BC%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%84%B1%EC%9E%A5%20%EB%B0%8F%20%EC%9E%90%EA%B8%88%20%EC%97%AC%EB%A0%A5%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 채권 Daily (2026.12.14) - 유안타증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.14%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 모든 것은 결국 물가로부터 - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EB%AA%A8%EB%93%A0%20%EA%B2%83%EC%9D%80%20%EA%B2%B0%EA%B5%AD%20%EB%AC%BC%EA%B0%80%EB%A1%9C%EB%B6%80%ED%84%B0%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 의도적으로 긴축 경계감을 주는 연준 - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%9D%98%EB%8F%84%EC%A0%81%EC%9C%BC%EB%A1%9C%20%EA%B8%B4%EC%B6%95%20%EA%B2%BD%EA%B3%84%EA%B0%90%EC%9D%84%20%EC%A3%BC%EB%8A%94%20%EC%97%B0%EC%A4%80%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 12/14 Kiwoom Fixed Income Weekly Review - 키움증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%2012_14%20Kiwoom%20Fixed%20Income%20Weekly%20Review%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] 달러-원 환율: 1,300원 하향 돌파의 조건 - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-14 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EB%8B%AC%EB%9F%AC-%EC%9B%90%20%ED%99%98%EC%9C%A8_%201%2C300%EC%9B%90%20%ED%95%98%ED%96%A5%20%EB%8F%8C%ED%8C%8C%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 다올투자증권 일반주주의 가격은 이사회 몫 - 한화투자증권
 來源: Naver Securities | 日期: 2026-12-11 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%20%EC%9D%BC%EB%B0%98%EC%A3%BC%EC%A3%BC%EC%9D%98%20%EA%B0%80%EA%B2%A9%EC%9D%80%20%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EB%AA%AB%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] 신한 자동차/철강금속 Weekly(2026.12.11) - 신한투자증권
-來源: Naver Securities | 日期: 2026-12-11 | 頁數: 未知 頁
-[📥 查看報告](https://www.shinhansec.com/siw/insights/research/list/view-popup.do)
 
 ### [產業] 공급부족이 만드는 판가인상 사이클 - 하나증권
 來源: Naver Securities | 日期: 2026-12-11 | 頁數: 4 頁
@@ -140,10 +400,6 @@
 來源: Naver Securities | 日期: 2026-12-11 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EB%B8%8C%EB%9D%BC%EC%A7%88_%20%EB%82%B4%EB%85%84%201%EB%B6%84%EA%B8%B0%EA%B9%8C%EC%A7%80%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EB%8F%99%EA%B2%B0%20%EC%A7%80%EC%86%8D%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
-### [產業] 디지털 자산Daily - 유안타증권
-來源: Naver Securities | 日期: 2026-12-10 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%94%94%EC%A7%80%ED%84%B8%20%EC%9E%90%EC%82%B0Daily%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [產業] 잠들지 않는 미국 증시 - 하나증권
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%9E%A0%EB%93%A4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%AF%B8%EA%B5%AD%20%EC%A6%9D%EC%8B%9C%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
@@ -168,10 +424,6 @@
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
-### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
-來源: Naver Securities | 日期: 2026-12-10 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [產業] 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회) - iM증권
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 74 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EA%B0%80%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%EB%A5%BC%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%8B%9C%EB%8C%80%20%28%EB%B9%84%EC%96%B4%EC%9E%88%EB%8A%94%20%EA%B3%B5%EA%B8%89%EB%A7%9D%2C%20%EB%B6%80%ED%92%88%20%EC%97%85%EC%B2%B4%EB%93%A4%EC%9D%98%20%EA%B8%B0%ED%9A%8C%29%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
@@ -195,6 +447,10 @@
 ### [投資] [IBKS Market Comment] 12월 FOMC, 시장 예상에 부합 - IBK투자증권
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BIBKS%20Market%20Comment%5D%2012%EC%9B%94%20FOMC%2C%20%EC%8B%9C%EC%9E%A5%20%EC%98%88%EC%83%81%EC%97%90%20%EB%B6%80%ED%95%A9%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 닷컴 시대의 복기: 1998년 vs. 2000년 조정 - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-10 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EB%8B%B7%EC%BB%B4%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EB%B3%B5%EA%B8%B0_%201998%EB%85%84%20vs.%202000%EB%85%84%20%EC%A1%B0%EC%A0%95%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [投資] [IBKS Daily] Start with IBKS(2026.12.10) 2026년 12월 FOMC 25bp 인상 - IBK투자증권
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 1 頁
@@ -260,10 +516,6 @@
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%5B12%EC%9B%94%20FOMC%20Review%5D%20%EC%9D%B8%EC%83%81.%20%EA%B8%B4%EC%B6%95%20%EC%86%8D%EB%8F%84%EB%8A%94%20%EB%8D%94%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%2C%20%EA%B8%B4%EC%B6%95%20%EC%A0%95%EB%8F%84%EB%8A%94%20%EB%AC%BC%EC%9D%8C%ED%91%9C%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
 
-### [債券] Eugenes FICC Update - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-10 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [債券] Daily Bond Morning Brief(2026.12.10) - 다올투자증권
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Daily%20Bond%20Morning%20Brief%282026.12.10%29%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -280,6 +532,10 @@
 來源: Naver Securities | 日期: 2026-12-10 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%2012%EC%9B%94%20FOMC_%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81%EB%B3%B4%EB%8B%A4%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%B8%B4%EC%B6%95%EC%9D%98%20%EC%A2%85%EC%B0%A9%EC%A0%90%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
 
+### [產業] 디지털 자산Daily - 유안타증권
+來源: Naver Securities | 日期: 2026-12-09 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%94%94%EC%A7%80%ED%84%B8%20%EC%9E%90%EC%82%B0Daily%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 일본, 중국 그리고 지방 공항 - 한화투자증권
 來源: Naver Securities | 日期: 2026-12-09 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%9D%BC%EB%B3%B8%2C%20%EC%A4%91%EA%B5%AD%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20%EC%A7%80%EB%B0%A9%20%EA%B3%B5%ED%95%AD%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -295,6 +551,14 @@
 ### [產業] 통신 Weekly - ‘해’는 ‘저’물지 않는다, KT 해저케이블 사업가치 부각 - 유안타증권
 來源: Naver Securities | 日期: 2026-12-09 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%86%B5%EC%8B%A0%20Weekly%20-%20%E2%80%98%ED%95%B4%E2%80%99%EB%8A%94%20%E2%80%98%EC%A0%80%E2%80%99%EB%AC%BC%EC%A7%80%20%EC%95%8A%EB%8A%94%EB%8B%A4%2C%20KT%20%ED%95%B4%EC%A0%80%EC%BC%80%EC%9D%B4%EB%B8%94%20%EC%82%AC%EC%97%85%EA%B0%80%EC%B9%98%20%EB%B6%80%EA%B0%81%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-09 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-09 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 해약환급금준비금은 해결될 수 있을까? - iM증권
 來源: Naver Securities | 日期: 2026-12-09 | 頁數: 3 頁
@@ -372,6 +636,10 @@
 來源: Naver Securities | 日期: 2026-12-09 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Daily%20Bond%20Morning%20Brief%282026.12.08%29%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-09 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [債券] 12월 FOMC Preview: 점도표가 중요한 이유 - 신한투자증권
 來源: Naver Securities | 日期: 2026-12-09 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%2012%EC%9B%94%20FOMC%20Preview_%20%EC%A0%90%EB%8F%84%ED%91%9C%EA%B0%80%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%9D%B4%EC%9C%A0%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -432,10 +700,6 @@
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%B2%A0%EA%B0%95%20Weekly%20-%20ATI%2C%20%EB%8B%88%EC%BC%88%EA%B3%84%20%EB%B6%84%EB%A7%90%ED%95%A9%EA%B8%88%20%EC%A6%9D%EC%84%A4%20%EA%B2%B0%EC%A0%95%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
-### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-08 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [產業] [ESG] LG에너지솔루션, 30일 안 전체 재개가 주가 변수 - 한화투자증권
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BESG%5D%20LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%2C%2030%EC%9D%BC%20%EC%95%88%20%EC%A0%84%EC%B2%B4%20%EC%9E%AC%EA%B0%9C%EA%B0%80%20%EC%A3%BC%EA%B0%80%20%EB%B3%80%EC%88%98%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -471,10 +735,6 @@
 ### [產業] 황금기의 미국 전력시장 톺아보기(feat. BAAJA) - 유진투자증권
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 72 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%99%A9%EA%B8%88%EA%B8%B0%EC%9D%98%20%EB%AF%B8%EA%B5%AD%20%EC%A0%84%EB%A0%A5%EC%8B%9C%EC%9E%A5%20%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8%B0%28feat.%20BAAJA%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
-來源: Naver Securities | 日期: 2026-12-08 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 주가누르기방지법 통과, 어떤 지주회사를 볼까? - 키움증권
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 4 頁
@@ -587,10 +847,6 @@
 ### [債券] 채권 Daily (2026.12.08) - 유안타증권
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.08%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
-
-### [債券] Eugenes FICC Update - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-08 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [債券] Weekly Credit Monitor - 신한투자증권
 來源: Naver Securities | 日期: 2026-12-08 | 頁數: 18 頁
@@ -711,6 +967,10 @@
 ### [產業] Kiwoom Healthcare 종합정리 (12/07) - 키움증권
 來源: Naver Securities | 日期: 2026-12-07 | 頁數: 18 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20Kiwoom%20Healthcare%20%EC%A2%85%ED%95%A9%EC%A0%95%EB%A6%AC%20%2812_07%29%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-07 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 연말에는 소보로빵 - SK증권
 來源: Naver Securities | 日期: 2026-12-07 | 頁數: 2 頁
@@ -908,6 +1168,10 @@
 來源: Naver Securities | 日期: 2026-12-07 | 頁數: 16 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%ED%9A%8C%EC%82%AC%EC%B1%84%20%EB%B0%9C%ED%96%89%20%EC%98%A8%EA%B8%B0%2C%20%EB%B2%8C%EC%8D%A8%20%ED%8D%BC%EC%A7%80%EB%82%98%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
 
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-07 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [債券] 12/07 Kiwoom Fixed Income Weekly Review - 키움증권
 來源: Naver Securities | 日期: 2026-12-07 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%2012_07%20Kiwoom%20Fixed%20Income%20Weekly%20Review%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
@@ -940,6 +1204,10 @@
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%209%EC%9B%94%20SMP%EA%B0%80%20%EB%82%AE%EC%95%98%EB%8D%98%20%EC%9D%B4%EC%9C%A0%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
 
+### [產業] 디지털 자산 Daily - 유안타증권
+來源: Naver Securities | 日期: 2026-12-04 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%94%94%EC%A7%80%ED%84%B8%20%EC%9E%90%EC%82%B0%20Daily%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 하나 Biweekly 제약/바이오: 정책과 대외 변수에서 수급 찾기 - 하나증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 16 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%95%98%EB%82%98%20Biweekly%20%EC%A0%9C%EC%95%BD_%EB%B0%94%EC%9D%B4%EC%98%A4_%20%EC%A0%95%EC%B1%85%EA%B3%BC%20%EB%8C%80%EC%99%B8%20%EB%B3%80%EC%88%98%EC%97%90%EC%84%9C%20%EC%88%98%EA%B8%89%20%EC%B0%BE%EA%B8%B0%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
@@ -960,6 +1228,10 @@
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2027%EB%85%84%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EB%B0%A9%EC%98%88%EC%82%B0_%20%EC%B2%A8%EB%8B%A8%EC%A0%84%EB%A0%A5%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
 
+### [產業] 27년 독일 국방예산: 커지는 안보 투자 필요성 - 대신증권
+來源: Naver Securities | 日期: 2026-12-04 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2027%EB%85%84%20%EB%8F%85%EC%9D%BC%20%EA%B5%AD%EB%B0%A9%EC%98%88%EC%82%B0_%20%EC%BB%A4%EC%A7%80%EB%8A%94%20%EC%95%88%EB%B3%B4%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 국산 전기차에 힘을 실어준다 - 하나증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EA%B5%AD%EC%82%B0%20%EC%A0%84%EA%B8%B0%EC%B0%A8%EC%97%90%20%ED%9E%98%EC%9D%84%20%EC%8B%A4%EC%96%B4%EC%A4%80%EB%8B%A4%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
@@ -967,6 +1239,14 @@
 ### [產業] 엔비디아, 스페이스X와 우주 AI서버랙 공개 - 유진투자증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%2C%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%EC%99%80%20%EC%9A%B0%EC%A3%BC%20AI%EC%84%9C%EB%B2%84%EB%9E%99%20%EA%B3%B5%EA%B0%9C%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-04 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-04 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [投資] Shinhan China Weekly(12월 1주차) - 신한투자증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 2 頁
@@ -1016,10 +1296,6 @@
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%2012_04%20%EB%8B%AC%EB%9F%AC%2C%20%EC%9C%84%ED%97%98%ED%9A%8C%ED%94%BC%EC%97%90%20%EA%B0%95%EC%84%B8%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
 
-### [投資] ESG snapshot - SK증권
-來源: Naver Securities | 日期: 2026-12-04 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20ESG%20snapshot%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [總經] 12/04, Kiwoom Morning Letter - 키움증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%2012_04%2C%20Kiwoom%20Morning%20Letter%20-%20%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C.pdf)
@@ -1047,6 +1323,10 @@
 ### [債券] 채권 Daily (2026.12.04) - 유안타증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.04%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-04 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [債券] Daily Bond Morning Brief(2026.12.04) - 다올투자증권
 來源: Naver Securities | 日期: 2026-12-04 | 頁數: 1 頁
@@ -1084,10 +1364,6 @@
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89%2C%202027%EB%85%84%20%EB%B2%A4%EC%B8%A0%EA%B0%80%20%EB%A8%BC%EC%A0%80%20%EB%8B%B5%ED%95%9C%EB%8B%A4%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
 
-### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-03 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [產業] 아마존 블랙프라이데이 결과 &아마존/틱톡샵 데이터 점검 - 교보증권
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 10 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%84%EB%A7%88%EC%A1%B4%20%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%20%EA%B2%B0%EA%B3%BC%20%26%EC%95%84%EB%A7%88%EC%A1%B4_%ED%8B%B1%ED%86%A1%EC%83%B5%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%90%EA%B2%80%20-%20%EA%B5%90%EB%B3%B4%EC%A6%9D%EA%B6%8C.pdf)
@@ -1107,10 +1383,6 @@
 ### [產業] BAAJA 통과: 미국 전력 인프라 투자 가속화 기대 - SK증권
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20BAAJA%20%ED%86%B5%EA%B3%BC_%20%EB%AF%B8%EA%B5%AD%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%EA%B0%80%EC%86%8D%ED%99%94%20%EA%B8%B0%EB%8C%80%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
-來源: Naver Securities | 日期: 2026-12-03 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 전력기기 산업: 여실지견 - 키움증권
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 45 頁
@@ -1188,10 +1460,6 @@
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.03%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
 
-### [債券] Eugenes FICC Update - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-03 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [債券] 미국 크레딧, 같은 약세 다른 이유 - iM증권
 來源: Naver Securities | 日期: 2026-12-03 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EB%AF%B8%EA%B5%AD%20%ED%81%AC%EB%A0%88%EB%94%A7%2C%20%EA%B0%99%EC%9D%80%20%EC%95%BD%EC%84%B8%20%EB%8B%A4%EB%A5%B8%20%EC%9D%B4%EC%9C%A0%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
@@ -1199,10 +1467,6 @@
 ### [公司] [034730] SK - 주주환원, 하방 보장에서 상방 공유로 - 대신증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 12 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%85%AC%E5%8F%B8%5D%20%5B034730%5D%20SK%20-%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%2C%20%ED%95%98%EB%B0%A9%20%EB%B3%B4%EC%9E%A5%EC%97%90%EC%84%9C%20%EC%83%81%EB%B0%A9%20%EA%B3%B5%EC%9C%A0%EB%A1%9C%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] 디지털 자산 Daily - 유안타증권
-來源: Naver Securities | 日期: 2026-12-02 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%94%94%EC%A7%80%ED%84%B8%20%EC%9E%90%EC%82%B0%20Daily%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 새로운 수급(New Money) - 대신증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 131 頁
@@ -1256,6 +1520,10 @@
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%202027%EB%85%84%20%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80%20%EB%B3%B4%EA%B8%89%20%EC%A0%9C%EB%8F%84%20%EB%B3%80%ED%99%94%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
 
+### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-02 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 로봇 인뎁스 해설 ⑥ – 기대감에서 숫자로 - 유진투자증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%A1%9C%EB%B4%87%20%EC%9D%B8%EB%8E%81%EC%8A%A4%20%ED%95%B4%EC%84%A4%20%E2%91%A5%20%E2%80%93%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%EC%84%9C%20%EC%88%AB%EC%9E%90%EB%A1%9C%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -1283,6 +1551,10 @@
 ### [產業] 11월 거래대금은 부진, 증안펀드가 만든 반등의 실마리 - SK증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%2011%EC%9B%94%20%EA%B1%B0%EB%9E%98%EB%8C%80%EA%B8%88%EC%9D%80%20%EB%B6%80%EC%A7%84%2C%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%EA%B0%80%20%EB%A7%8C%EB%93%A0%20%EB%B0%98%EB%93%B1%EC%9D%98%20%EC%8B%A4%EB%A7%88%EB%A6%AC%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-12-02 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] Weekly Amazon Beauty Check - SK증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 10 頁
@@ -1400,6 +1672,10 @@
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20%EC%B1%84%EA%B6%8C%20Daily%20%282026.12.02%29%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
 
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-12-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [債券] Daily Bond Morning Brief(2026.12.02) - 다올투자증권
 來源: Naver Securities | 日期: 2026-12-02 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Daily%20Bond%20Morning%20Brief%282026.12.02%29%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -1424,6 +1700,10 @@
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BESG%5D%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%ED%95%9C%EB%8F%84%20%EC%99%84%ED%99%94%20%EC%B2%AB%20%EC%A3%BC%2C%20%EB%A7%A4%EC%9E%85%20%EA%B3%B5%EC%8B%9C%EB%8A%94%202020%EB%85%84%EC%9D%98%205%EB%B6%84%EC%9D%98%201%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
+### [產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권
+來源: Naver Securities | 日期: 2026-12-01 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BESG%20%26%20Transition%5D%20%ED%86%B5%ED%82%A4%5B%E9%80%9A%20Keys%5D%20Transition%20Weekly%20-%20%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [產業] 나는 K-뷰티, 그 후 러브콜은 계속된다 - 대신증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 88 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EB%82%98%EB%8A%94%20K-%EB%B7%B0%ED%8B%B0%2C%20%EA%B7%B8%20%ED%9B%84%20%EB%9F%AC%EB%B8%8C%EC%BD%9C%EC%9D%80%20%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
@@ -1439,10 +1719,6 @@
 ### [產業] [로봇] 변화의 서막 - IBK투자증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5B%EB%A1%9C%EB%B4%87%5D%20%EB%B3%80%ED%99%94%EC%9D%98%20%EC%84%9C%EB%A7%89%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] 안녕하세요 데일리에요 (로봇/방산/조선) - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-01 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%97%90%EC%9A%94%20%28%EB%A1%9C%EB%B4%87_%EB%B0%A9%EC%82%B0_%EC%A1%B0%EC%84%A0%29%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 중국의 로봇 수출 통제, 한국의 기회 - 유진투자증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 5 頁
@@ -1468,10 +1744,6 @@
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%9D%B4%EB%B3%B4%EB%84%A4%EC%8B%9C%EB%A7%99%2C%20%ED%82%A4%ED%8A%B8%EB%A3%A8%EB%8B%A4%20%EC%A0%9C%EC%B9%98%EA%B3%A0%20%EB%AF%B8%EA%B5%AD%20%EC%A7%84%EC%B6%9C%20%EA%B0%80%EC%8B%9C%ED%99%94%20-%20DS%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
-### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
-來源: Naver Securities | 日期: 2026-12-01 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
-
 ### [產業] 지상에는 BTM, 우주에는 AI 위성 - iM증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 71 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A7%80%EC%83%81%EC%97%90%EB%8A%94%20BTM%2C%20%EC%9A%B0%EC%A3%BC%EC%97%90%EB%8A%94%20AI%20%EC%9C%84%EC%84%B1%20-%20iM%EC%A6%9D%EA%B6%8C.pdf)
@@ -1491,6 +1763,10 @@
 ### [投資] [12월 주식시장 전망과 전략] 회복탄력성이 높은 투자대안을 찾아서 - 유안타증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 60 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5B12%EC%9B%94%20%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5%20%EC%A0%84%EB%A7%9D%EA%B3%BC%20%EC%A0%84%EB%9E%B5%5D%20%ED%9A%8C%EB%B3%B5%ED%83%84%EB%A0%A5%EC%84%B1%EC%9D%B4%20%EB%86%92%EC%9D%80%20%ED%88%AC%EC%9E%90%EB%8C%80%EC%95%88%EC%9D%84%20%EC%B0%BE%EC%95%84%EC%84%9C%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 주간 금리·환율 전망 - 대신증권
+來源: Naver Securities | 日期: 2026-12-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EC%A3%BC%EA%B0%84%20%EA%B8%88%EB%A6%AC%C2%B7%ED%99%98%EC%9C%A8%20%EC%A0%84%EB%A7%9D%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [投資] AI 저가매수세와 증안펀드 기대감, 외국인 주도 반등 지속 - 대신증권
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 3 頁
@@ -1572,9 +1848,9 @@
 來源: Naver Securities | 日期: 2026-12-01 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Daily%20Bond%20Morning%20Brief%282026.12.01%29%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
-### [債券] Eugenes FICC Update - 유진투자증권
-來源: Naver Securities | 日期: 2026-12-01 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+### [債券] Weekly Credit Monitor - 신한투자증권
+來源: Naver Securities | 日期: 2026-12-01 | 頁數: 18 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Weekly%20Credit%20Monitor%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 디지털 자산 : 디지털 자산 Daily - 유안타증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 4 頁
@@ -1627,10 +1903,6 @@
 ### [產業] 우려와 달리 강한 시장 수요 확인 - 하나증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 29 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%9A%B0%EB%A0%A4%EC%99%80%20%EB%8B%AC%EB%A6%AC%20%EA%B0%95%ED%95%9C%20%EC%8B%9C%EC%9E%A5%20%EC%88%98%EC%9A%94%20%ED%99%95%EC%9D%B8%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
-
-### [產業] 알아두면 쓸모있는 콘텐츠 캘린더 - 하나증권
-來源: Naver Securities | 日期: 2026-11-30 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%95%8C%EC%95%84%EB%91%90%EB%A9%B4%20%EC%93%B8%EB%AA%A8%EC%9E%88%EB%8A%94%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%BA%98%EB%A6%B0%EB%8D%94%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] Re-NEWable Weekly [12월 1주차] - 교보증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 2 頁
@@ -1687,6 +1959,10 @@
 ### [產業] 중소형주 - 바닥 낮아진 코스닥 거래대금 - SK증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%EC%A4%91%EC%86%8C%ED%98%95%EC%A3%BC%20-%20%EB%B0%94%EB%8B%A5%20%EB%82%AE%EC%95%84%EC%A7%84%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B1%B0%EB%9E%98%EB%8C%80%EA%B8%88%20-%20SK%EC%A6%9D%EA%B6%8C.pdf)
+
+### [產業] [IBKS Daily] 인터넷/게임 - IBK투자증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%94%A2%E6%A5%AD%5D%20%5BIBKS%20Daily%5D%20%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B2%8C%EC%9E%84%20-%20IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [產業] 삼성 휴머노이드에 대한 기대, 공급망에 대한 선별 접근과 ETF 수급 체크 - iM증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 23 頁
@@ -1764,9 +2040,21 @@
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EB%8C%80%EC%99%B8%20%EC%95%85%EC%9E%AC%20%EC%A7%84%EC%A0%95%EA%B3%BC%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%2C%20KOSPI%C2%B7KOSDAQ%20%EB%90%98%EB%8F%8C%EB%A6%BC%20%EC%9E%A5%EC%84%B8%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
 
+### [投資] 조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지 - 대신증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 400 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EC%A1%B0%EC%A0%95%EC%9D%98%20%EB%81%9D%EC%9E%90%EB%9D%BD%21%20%EC%A0%A0%EC%8A%A8%20%ED%99%A9%2C%20FOMC%2C%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%EC%9D%84%20%EB%84%98%EC%96%B4%20%EC%A0%95%EC%83%81%ED%99%94%EB%A1%9C...%2027%EB%85%84%20KOSPI%20Band%204%2C300%20~%207%2C500p%EB%A1%9C%20%ED%95%98%ED%96%A5%2C%20%EC%83%81%EA%B3%A0%ED%95%98%EC%A0%80%20%EC%9C%A0%EC%A7%80%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] 대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세 - 대신증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EB%8C%80%EC%99%B8%20%EC%95%85%EC%9E%AC%20%EC%A7%84%EC%A0%95%EA%B3%BC%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%2C%20KOSPI%C2%B7KOSDAQ%20%EB%90%98%EB%8F%8C%EB%A6%BC%20%EC%9E%A5%EC%84%B8%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [投資] 국면 전환 시대의 새로운 표준, TPA : 자산에서 리스크의 배분으로 - 유진투자증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 41 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%EA%B5%AD%EB%A9%B4%20%EC%A0%84%ED%99%98%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EC%83%88%EB%A1%9C%EC%9A%B4%20%ED%91%9C%EC%A4%80%2C%20TPA%20_%20%EC%9E%90%EC%82%B0%EC%97%90%EC%84%9C%20%EB%A6%AC%EC%8A%A4%ED%81%AC%EC%9D%98%20%EB%B0%B0%EB%B6%84%EC%9C%BC%EB%A1%9C%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E6%8A%95%E8%B3%87%5D%20%5BQuant%20Comment%5D%20%EA%B5%AD%EB%82%B4%EC%99%B8%20%EC%A3%BC%EA%B0%84%20%EC%9D%B4%EC%9D%B5%20%EB%8F%99%ED%96%A5%20%EC%B2%B4%ED%81%AC%20-%20%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [投資] [12월 주식시장 전망과 전략] 지수의 바닥과 주도주의 변화 - 하나증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 37 頁
@@ -1872,6 +2160,14 @@
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 12 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%2011%EC%9B%94%20%EA%B8%88%ED%86%B5%EC%9C%84%20REVIEW%20%EC%84%B1%EC%9E%A5%EB%A5%A0%20%EB%94%B0%EB%9D%BC%20%EC%98%AC%EB%9D%BC%20%EA%B0%88%20%EC%88%98%20%EC%97%86%EB%8A%94%20%EC%B5%9C%EC%A2%85%EA%B8%88%EB%A6%AC%20-%20%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C.pdf)
 
+### [總經] 신한 Econ Check-up - 신한투자증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EC%8B%A0%ED%95%9C%20Econ%20Check-up%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [總經] 신한 FX Check-up - 신한투자증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EC%8B%A0%ED%95%9C%20FX%20Check-up%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
 ### [總經] 관세 복원에도 불확실성은 정점 통과 - 신한투자증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E7%B8%BD%E7%B6%93%5D%20%EA%B4%80%EC%84%B8%20%EB%B3%B5%EC%9B%90%EC%97%90%EB%8F%84%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%EC%9D%80%20%EC%A0%95%EC%A0%90%20%ED%86%B5%EA%B3%BC%20-%20%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
@@ -1891,6 +2187,10 @@
 ### [債券] Daily Bond Morning Brief(2026.11.30) - 다올투자증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Daily%20Bond%20Morning%20Brief%282026.11.30%29%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
+
+### [債券] Eugenes FICC Update - 유진투자증권
+來源: Naver Securities | 日期: 2026-11-30 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub-naver/main/all%20report%20pdf/%5B%E5%82%B5%E5%88%B8%5D%20Eugenes%20FICC%20Update%20-%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf)
 
 ### [債券] FI Weekly - 낙관적인 한은과 시장과의 괴리 - 유진투자증권
 來源: Naver Securities | 日期: 2026-11-30 | 頁數: 3 頁
