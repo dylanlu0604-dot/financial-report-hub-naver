@@ -2,101 +2,101 @@
   {
     "html_file": "source01.html",
     "text_file": "source01.txt",
-    "documents": 49,
-    "characters": 900676,
-    "html_bytes": 1591657,
-    "text_bytes": 1576805,
-    "first_title": "015_[債券] [12월 FOMC] 눈 깜짝 않은 연준 - 하나증권",
-    "last_title": "516_[總經] 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아 - iM증권"
+    "documents": 44,
+    "characters": 775781,
+    "html_bytes": 1402477,
+    "text_bytes": 1390653,
+    "first_title": "005_[債券] 12월 FOMC Review_ 2027년 동결 전망 유지 - 키움증권",
+    "last_title": "470_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
   },
   {
     "html_file": "source02.html",
     "text_file": "source02.txt",
-    "documents": 50,
-    "characters": 900604,
-    "html_bytes": 1497916,
-    "text_bytes": 1483481,
-    "first_title": "003_[債券] 12월 FOMC Preview_ 점도표가 중요한 이유 - 신한투자증권",
-    "last_title": "517_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
+    "documents": 46,
+    "characters": 774057,
+    "html_bytes": 1333326,
+    "text_bytes": 1317057,
+    "first_title": "011_[債券] 2027년 국고채 발행_ 장기물 비중 축소가 절실 - 하나증권",
+    "last_title": "473_[總經] 한국 11월 소비자물가; 기저효과의 상하방 압력 공존 - 신한투자증권"
   },
   {
     "html_file": "source03.html",
     "text_file": "source03.txt",
-    "documents": 52,
-    "characters": 901513,
-    "html_bytes": 1516566,
-    "text_bytes": 1505339,
-    "first_title": "007_[債券] 12월 FOMC 프리뷰_ 25bp 인상과 그 이후 스텝 - 유진투자증권",
-    "last_title": "512_[總經] 한국 11월 소비자물가; 기저효과의 상하방 압력 공존 - 신한투자증권"
+    "documents": 47,
+    "characters": 775892,
+    "html_bytes": 1322125,
+    "text_bytes": 1312446,
+    "first_title": "023_[債券] [FOMC 프리뷰] 인상보다 점도표가 중요 - 한화투자증권",
+    "last_title": "477_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
   },
   {
     "html_file": "source04.html",
     "text_file": "source04.txt",
-    "documents": 52,
-    "characters": 900753,
-    "html_bytes": 1574979,
-    "text_bytes": 1559836,
+    "documents": 48,
+    "characters": 775991,
+    "html_bytes": 1379830,
+    "text_bytes": 1362770,
     "first_title": "001_[債券] 12_07 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "492_[總經] 경제의 판도를 움직이는 변수들 - 유안타증권"
+    "last_title": "474_[總經] 한국 11월 수출입; 반도체 중심 수출 호조 지속 - 신한투자증권"
   },
   {
     "html_file": "source05.html",
     "text_file": "source05.txt",
-    "documents": 52,
-    "characters": 900705,
-    "html_bytes": 1606408,
-    "text_bytes": 1588121,
-    "first_title": "018_[債券] [FI Comment] 미래대응기금의 채권시장 영향 점검 - 한화투자증권",
-    "last_title": "509_[總經] 중국, 늪에 빠진 내수와 AI 모멘텀 - iM증권"
+    "documents": 48,
+    "characters": 775988,
+    "html_bytes": 1359217,
+    "text_bytes": 1345713,
+    "first_title": "003_[債券] 12월 FOMC Preview_ 점도표가 중요한 이유 - 신한투자증권",
+    "last_title": "476_[總經] 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아 - iM증권"
   },
   {
     "html_file": "source06.html",
     "text_file": "source06.txt",
-    "documents": 52,
-    "characters": 900527,
-    "html_bytes": 1622533,
-    "text_bytes": 1609668,
-    "first_title": "002_[債券] 12_14 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "510_[總經] 페트로 달러 시대에서 칩 달러 시대로 - iM증권"
+    "documents": 48,
+    "characters": 775948,
+    "html_bytes": 1256213,
+    "text_bytes": 1244576,
+    "first_title": "006_[債券] 12월 FOMC 리뷰_ 인상의 중후반부에 진입 - 유진투자증권",
+    "last_title": "460_[總經] 미국 임시예산 만료 임박, 고개를 드는 재정 리스크 - 신한투자증권"
   },
   {
     "html_file": "source07.html",
     "text_file": "source07.txt",
-    "documents": 53,
-    "characters": 900565,
-    "html_bytes": 1525258,
-    "text_bytes": 1505769,
-    "first_title": "004_[債券] 12월 FOMC Preview_ 추가 인상 가능성을 남겨둘까 - 키움증권",
-    "last_title": "508_[總經] 점점 더 강해지는 달러, 원인은_ - iM증권"
+    "documents": 49,
+    "characters": 773983,
+    "html_bytes": 1269837,
+    "text_bytes": 1257993,
+    "first_title": "007_[債券] 12월 FOMC 프리뷰_ 25bp 인상과 그 이후 스텝 - 유진투자증권",
+    "last_title": "462_[總經] 신한 Econ Check-up - 신한투자증권"
   },
   {
     "html_file": "source08.html",
     "text_file": "source08.txt",
-    "documents": 53,
-    "characters": 900650,
-    "html_bytes": 1583935,
-    "text_bytes": 1570967,
-    "first_title": "013_[債券] 27년 국고채 공급 전망 업데이트 - iM증권",
-    "last_title": "514_[總經] 한국 물가 예측모형_ 비용에서 수요 압력으로 - 신한투자증권"
+    "documents": 49,
+    "characters": 775174,
+    "html_bytes": 1263019,
+    "text_bytes": 1252152,
+    "first_title": "014_[債券] [12월 FOMC Review] 인상. 긴축 속도는 더 빠르게, 긴축 정도는 물음표 - SK증권",
+    "last_title": "459_[總經] 미국 고용_ 달라진 것은 없다 - 대신증권"
   },
   {
     "html_file": "source09.html",
     "text_file": "source09.txt",
-    "documents": 52,
-    "characters": 900648,
-    "html_bytes": 1562559,
-    "text_bytes": 1551301,
-    "first_title": "011_[債券] 2027년 국고채 발행_ 장기물 비중 축소가 절실 - 하나증권",
-    "last_title": "515_[總經] 한국 수출_ 정점을 향해 - 대신증권"
+    "documents": 49,
+    "characters": 775666,
+    "html_bytes": 1335850,
+    "text_bytes": 1326017,
+    "first_title": "032_[債券] Eugenes FICC Update - 유진투자증권",
+    "last_title": "472_[總經] 중국, 늪에 빠진 내수와 AI 모멘텀 - iM증권"
   },
   {
     "html_file": "source10.html",
     "text_file": "source10.txt",
-    "documents": 52,
-    "characters": 900681,
-    "html_bytes": 1553214,
-    "text_bytes": 1540162,
-    "first_title": "008_[債券] 12월 FOMC_ 금리 인상보다 중요한 것은 긴축의 종착점 - iM증권",
-    "last_title": "494_[總經] 미국 11월 PPI_ 생산비 부담, 전가와 감내 사이 - SK증권"
+    "documents": 49,
+    "characters": 774982,
+    "html_bytes": 1416395,
+    "text_bytes": 1403278,
+    "first_title": "019_[債券] [FI Comment] 타이트해지는 유동성 환경 - 한화투자증권",
+    "last_title": "455_[總經] 경제의 판도를 움직이는 변수들 - 유안타증권"
   }
 ]
