@@ -47,9 +47,6 @@ jobs:
         env:
           NAVER_REPORT_WINDOW_DAYS: '15'
 
-      - name: Merge PDFs by source
-        run: python merge_pdfs.py
-
       - name: Build NotebookLM HTML and text sources
         run: python build_merged_plain_text_html.py
 
@@ -60,8 +57,8 @@ jobs:
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/ index.html "all report pdf/" merged_pdfs/ merged_plain_text_html/
-          git add main.py boilerplate_filter.py merge_pdfs.py check_generated_pdf_sizes.py build_merged_plain_text_html.py download_pdf.py
+          git add .gitignore data/ index.html "all report pdf/" merged_plain_text_html/
+          git add main.py boilerplate_filter.py check_generated_pdf_sizes.py build_merged_plain_text_html.py download_pdf.py
           git add requirements.txt README.md .github/workflows/naver.yml rss_translation.py
           if [ -f rss_title_translations.json ]; then git add rss_title_translations.json; fi
           if git diff --cached --quiet; then

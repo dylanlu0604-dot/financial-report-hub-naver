@@ -21,7 +21,6 @@
 - `data/reports_for_notebooklm.md`：NotebookLM 報告與 PDF 連結清單。
 - `data/rss_naver_securities.xml`：Naver Securities RSS 訂閱源。
 - `all report pdf/`：下載的原始 PDF，報告連結使用本倉庫的 GitHub Raw 檔案。
-- `merged_pdfs/`：依來源合併並自動分卷的 PDF。
 - `merged_plain_text_html/`：抽取 PDF 文字、過濾常見免責樣板後，固定產生 10 個 TXT 來源連結及對應 HTML 分卷，適合 NotebookLM 網址匯入。
 - `notebooklm-five-source-extension/`：NotebookLM Chrome 擴充套件；依分卷清單匯入 Naver 報告文字來源，並建立分析筆記。
 
@@ -35,7 +34,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 playwright install chromium
 python -u main.py
-python merge_pdfs.py
 python build_merged_plain_text_html.py
 python check_generated_pdf_sizes.py
 ```
