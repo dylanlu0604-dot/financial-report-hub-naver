@@ -2874,8 +2874,8 @@ Credit Analysis
 ## Document 076: [投資] 12_03 달러, 긴축 경계감 속 강세 - 키움증권
 
 Source PDF: all report pdf/[投資] 12_03 달러, 긴축 경계감 속 강세 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -5247,8 +5247,8 @@ Compliance Notice
 ## Document 118: [投資] [IBKS Daily] Start with IBKS(2026.12.03) 코스피는 5거래일 연속 상승 중 - IBK투자증권
 
 Source PDF: all report pdf/[投資] [IBKS Daily] Start with IBKS(2026.12.03) 코스피는 5거래일 연속 상승 중 - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -10790,8 +10790,8 @@ KOSPI
 ## Document 178: [投資] ETF 수급 Weekly_ 외국인 수급 전환 분석 - 신한투자증권
 
 Source PDF: all report pdf/[投資] ETF 수급 Weekly_ 외국인 수급 전환 분석 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -17658,8 +17658,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 301: [產業] VLCC 피격과 운임 상승의 상관관계 - 하나증권
 
 Source PDF: all report pdf/[產業] VLCC 피격과 운임 상승의 상관관계 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

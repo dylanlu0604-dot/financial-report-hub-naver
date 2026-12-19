@@ -10370,8 +10370,8 @@ Notice
 ## Document 206: [投資] 베어마켓 랠리인가, 추세 변곡점인가 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 베어마켓 랠리인가, 추세 변곡점인가 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -15759,7 +15759,7 @@ ESG
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 1
 Extraction status: ok
 
@@ -24074,7 +24074,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요 (로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 1
 Extraction status: ok
 
@@ -30353,8 +30353,8 @@ Appendix
 ## Document 394: [產業] 현대차 자율주행, 2027년 벤츠가 먼저 답한다 - 하나증권
 
 Source PDF: all report pdf/[產業] 현대차 자율주행, 2027년 벤츠가 먼저 답한다 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 

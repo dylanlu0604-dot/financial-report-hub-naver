@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 019: [債券] [FI Comment] 타이트해지는 유동성 환경 - 한화투자증권
 
 Source PDF: all report pdf/[債券] [FI Comment] 타이트해지는 유동성 환경 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -21807,7 +21807,7 @@ LG에너지솔루션 수정TP(원)
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요(로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-15
+Date: 2026-12-11
 Pages: 1
 Extraction status: ok
 
@@ -29769,7 +29769,7 @@ OCI홀딩스 188,400 +1.51 +1.89 +9.85 -12 +123 +37 -57 60LONGi Green Energy CH 
 
 Source PDF: all report pdf/[總經] 신한 Econ Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 5
 Extraction status: ok
 

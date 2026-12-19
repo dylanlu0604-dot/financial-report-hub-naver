@@ -2695,8 +2695,8 @@ BBB+ 3Y vs. A- 3Y(우)
 ## Document 044: [債券] 미국 크레딧, 같은 약세 다른 이유 - iM증권
 
 Source PDF: all report pdf/[債券] 미국 크레딧, 같은 약세 다른 이유 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -8166,7 +8166,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 8
 Extraction status: ok
 
@@ -9957,8 +9957,8 @@ VPBank 6.60% ~1.6%p 8.20%
 ## Document 164: [投資] AI 밸류체인 반등에도 상원 청문회와 매크로 부담 공존 - 대신증권
 
 Source PDF: all report pdf/[投資] AI 밸류체인 반등에도 상원 청문회와 매크로 부담 공존 - 대신증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -10356,7 +10356,7 @@ KOSPI
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-18
+Date: 2026-12-04
 Pages: 1
 Extraction status: ok
 
@@ -14263,8 +14263,8 @@ Compliance Notice
 ## Document 276: [產業] BAAJA 통과_ 미국 전력 인프라 투자 가속화 기대 - SK증권
 
 Source PDF: all report pdf/[產業] BAAJA 통과_ 미국 전력 인프라 투자 가속화 기대 - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 9
 Extraction status: ok
 
@@ -22205,7 +22205,7 @@ iM증권 투자비율 등급 공시 2026-09-30 기준
 
 Source PDF: all report pdf/[產業] 디지털 자산 Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-07
 Pages: 4
 Extraction status: ok
 
@@ -29887,8 +29887,8 @@ Compliance Notice
 ## Document 411: [總經] 12_03, Kiwoom Morning Letter - 키움증권
 
 Source PDF: all report pdf/[總經] 12_03, Kiwoom Morning Letter - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 
@@ -32134,7 +32134,7 @@ COMPLIANCE NOTICE
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 4
 Extraction status: ok
 

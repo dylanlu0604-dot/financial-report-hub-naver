@@ -2714,7 +2714,7 @@ MMF*
 
 Source PDF: all report pdf/[債券] Weekly Credit Monitor - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-15
+Date: 2026-12-08
 Pages: 18
 Extraction status: ok
 
@@ -11144,8 +11144,8 @@ Compliance Notice
 ## Document 186: [投資] SK증권 Research Signature #6. 다변수 방정식_ 2027년 챙겨야 할 변수들 - SK증권
 
 Source PDF: all report pdf/[投資] SK증권 Research Signature #6. 다변수 방정식_ 2027년 챙겨야 할 변수들 - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 103
 Extraction status: ok
 
@@ -16282,7 +16282,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 화수분전략 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 15
 Extraction status: ok
 
@@ -27720,8 +27720,8 @@ LG 유플러스 (032640) 투자등급 및 목표주가 추이
 ## Document 395: [產業] 현대차_기아 11월 글로벌 판매 - 유진투자증권
 
 Source PDF: all report pdf/[產業] 현대차_기아 11월 글로벌 판매 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 8
 Extraction status: ok
 

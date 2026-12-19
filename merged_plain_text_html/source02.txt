@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 025: [債券] Daily Bond Morning Brief(2026.12.03) - 다올투자증권
 
 Source PDF: all report pdf/[債券] Daily Bond Morning Brief(2026.12.03) - 다올투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -258,7 +258,7 @@ IRS(%) CRS(%) Spread(bp)
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 2
 Extraction status: ok
 
@@ -3957,8 +3957,8 @@ Compliance Notice
 ## Document 113: [投資] [Global Watchlist] 수익성 부담은 여전. 그래도 반등의 기대값이 더 높다 - iM증권
 
 Source PDF: all report pdf/[投資] [Global Watchlist] 수익성 부담은 여전. 그래도 반등의 기대값이 더 높다 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 35
 Extraction status: ok
 
@@ -6153,8 +6153,8 @@ Compliance Notice
 ## Document 176: [投資] ETF Catch-up 눈에 띄는 FCF - 하나증권
 
 Source PDF: all report pdf/[投資] ETF Catch-up 눈에 띄는 FCF - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-03
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -28613,7 +28613,7 @@ ESG
 
 Source PDF: all report pdf/[產業] 디지털 자산Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-09
+Date: 2026-12-10
 Pages: 4
 Extraction status: ok
 
