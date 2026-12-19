@@ -3,100 +3,100 @@
     "html_file": "source01.html",
     "text_file": "source01.txt",
     "documents": 39,
-    "characters": 685133,
-    "html_bytes": 1224634,
-    "text_bytes": 1212606,
-    "first_title": "016_[債券] [12월] ‘12개월 선행’ 지표의 함정 - 하나증권",
-    "last_title": "440_[總經] 달러 추가 강세, 12월 FOMC회의에 달렸다 - iM증권"
+    "characters": 600504,
+    "html_bytes": 1067385,
+    "text_bytes": 1058411,
+    "first_title": "001_[債券] 12_07 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "422_[總經] 유가, 추가 하락할까_ - iM증권"
   },
   {
     "html_file": "source02.html",
     "text_file": "source02.txt",
-    "documents": 43,
-    "characters": 685165,
-    "html_bytes": 1208646,
-    "text_bytes": 1198929,
-    "first_title": "025_[債券] Daily Bond Morning Brief(2026.12.03) - 다올투자증권",
-    "last_title": "448_[總經] 엇갈린 고용지표, 연준의 판단 기준 찾기 - 신한투자증권"
+    "documents": 42,
+    "characters": 600585,
+    "html_bytes": 1098256,
+    "text_bytes": 1082931,
+    "first_title": "018_[債券] [FI Comment] 미래대응기금의 채권시장 영향 점검 - 한화투자증권",
+    "last_title": "418_[總經] 엇갈린 고용지표, 연준의 판단 기준 찾기 - 신한투자증권"
   },
   {
     "html_file": "source03.html",
     "text_file": "source03.txt",
-    "documents": 46,
-    "characters": 684914,
-    "html_bytes": 1210283,
-    "text_bytes": 1195638,
-    "first_title": "004_[債券] 12월 FOMC Preview_ 추가 인상 가능성을 남겨둘까 - 키움증권",
-    "last_title": "455_[總經] 중국, 늪에 빠진 내수와 AI 모멘텀 - iM증권"
+    "documents": 42,
+    "characters": 600676,
+    "html_bytes": 1043793,
+    "text_bytes": 1033169,
+    "first_title": "025_[債券] Daily Bond Morning Brief(2026.12.08) - 다올투자증권",
+    "last_title": "408_[總經] ‘No Hire No Fire’ 고착화, 미 연준 금리정책에 변수 - iM증권"
   },
   {
     "html_file": "source04.html",
     "text_file": "source04.txt",
-    "documents": 46,
-    "characters": 684520,
-    "html_bytes": 1203120,
-    "text_bytes": 1190607,
-    "first_title": "012_[債券] 2027년 예산안_ 개선될 수급, 제한될 스팁 - 신한투자증권",
-    "last_title": "456_[總經] 한국 11월 소비자물가; 기저효과의 상하방 압력 공존 - 신한투자증권"
+    "documents": 44,
+    "characters": 600595,
+    "html_bytes": 1052630,
+    "text_bytes": 1041346,
+    "first_title": "011_[債券] 2000년, 2018년 어느 쪽을 닮았나 - 신한투자증권",
+    "last_title": "424_[總經] 점점 더 강해지는 달러, 원인은_ - iM증권"
   },
   {
     "html_file": "source05.html",
     "text_file": "source05.txt",
-    "documents": 47,
-    "characters": 685088,
-    "html_bytes": 1185988,
-    "text_bytes": 1175971,
-    "first_title": "017_[債券] [26년 12월 BOJ 금정위 Preview] 인상전망. 속도는 유지, 최종금리는 2.00% - SK증권",
-    "last_title": "458_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
+    "documents": 43,
+    "characters": 600466,
+    "html_bytes": 1051059,
+    "text_bytes": 1036487,
+    "first_title": "002_[債券] 12_14 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "405_[總經] AI 암호 해독과 해킹의 시대 금의 역할 - 신한투자증권"
   },
   {
     "html_file": "source06.html",
     "text_file": "source06.txt",
-    "documents": 47,
-    "characters": 684894,
-    "html_bytes": 1205616,
-    "text_bytes": 1194967,
-    "first_title": "007_[債券] 12월 FOMC 프리뷰_ 25bp 인상과 그 이후 스텝 - 유진투자증권",
-    "last_title": "453_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
+    "documents": 43,
+    "characters": 600624,
+    "html_bytes": 1001567,
+    "text_bytes": 992239,
+    "first_title": "012_[債券] 2027년 예산안_ 개선될 수급, 제한될 스팁 - 신한투자증권",
+    "last_title": "426_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
   },
   {
     "html_file": "source07.html",
     "text_file": "source07.txt",
-    "documents": 47,
-    "characters": 684993,
-    "html_bytes": 1174364,
-    "text_bytes": 1159901,
-    "first_title": "001_[債券] 12_07 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "451_[總經] 유가 급락, 달러 강세를 제어할 변수 - iM증권"
+    "documents": 43,
+    "characters": 600539,
+    "html_bytes": 1005948,
+    "text_bytes": 995718,
+    "first_title": "007_[債券] 12월 FOMC 프리뷰_ 25bp 인상과 그 이후 스텝 - 유진투자증권",
+    "last_title": "420_[總經] 열어둔 백투백 인상 - 신한투자증권"
   },
   {
     "html_file": "source08.html",
     "text_file": "source08.txt",
-    "documents": 49,
-    "characters": 684556,
-    "html_bytes": 1185013,
-    "text_bytes": 1174059,
-    "first_title": "011_[債券] 2000년, 2018년 어느 쪽을 닮았나 - 신한투자증권",
-    "last_title": "446_[總經] 신한 FX Check-up - 신한투자증권"
+    "documents": 44,
+    "characters": 601069,
+    "html_bytes": 969299,
+    "text_bytes": 957702,
+    "first_title": "003_[債券] 12월 FOMC Preview_ 점도표가 중요한 이유 - 신한투자증권",
+    "last_title": "425_[總經] 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아 - iM증권"
   },
   {
     "html_file": "source09.html",
     "text_file": "source09.txt",
-    "documents": 47,
-    "characters": 685161,
-    "html_bytes": 1154394,
-    "text_bytes": 1141908,
-    "first_title": "019_[債券] [FI Comment] 타이트해지는 유동성 환경 - 한화투자증권",
-    "last_title": "457_[總經] 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아 - iM증권"
+    "documents": 43,
+    "characters": 600599,
+    "html_bytes": 1042823,
+    "text_bytes": 1032221,
+    "first_title": "019_[債券] [FI Weekly] Warsh는 무엇으로 금융여건을 판단하나 - 한화투자증권",
+    "last_title": "423_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
   },
   {
     "html_file": "source10.html",
     "text_file": "source10.txt",
-    "documents": 47,
-    "characters": 685185,
-    "html_bytes": 1148421,
-    "text_bytes": 1134100,
-    "first_title": "002_[債券] 12_14 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "433_[總經] [매크로 COMMENT] 미국 11 월 고용_ 긴축의 명분과 이를 감내할 여력 - SK증권"
+    "documents": 43,
+    "characters": 600633,
+    "html_bytes": 1080638,
+    "text_bytes": 1072211,
+    "first_title": "005_[債券] 12월 FOMC Review_ 2027년 동결 전망 유지 - 키움증권",
+    "last_title": "397_[總經] 4.1%의 속사정 - 한화투자증권"
   }
 ]
