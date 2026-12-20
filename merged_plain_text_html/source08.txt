@@ -3111,8 +3111,8 @@ USD/CNH WTI    브렌트유
 ## Document 071: [投資] 12_04, 젠슨 황 리스크에도 강세를 보인 반도체주 - 키움증권
 
 Source PDF: all report pdf/[投資] 12_04, 젠슨 황 리스크에도 강세를 보인 반도체주 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -11346,8 +11346,8 @@ Strategy Idea
 ## Document 230: [產業] 3분기 실적보다 내년 개선 가능 업체에 주목 - 하나증권
 
 Source PDF: all report pdf/[產業] 3분기 실적보다 내년 개선 가능 업체에 주목 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -23170,8 +23170,8 @@ OCI홀딩스 183,600 +0.55 -12.36 -6.99 +46 +234 -54 -319 60LONGi Green Energy C
 ## Document 400: [總經] [Global Markets Monitor] 미국 소비의 명(明)과 암(暗) - IBK투자증권
 
 Source PDF: all report pdf/[總經] [Global Markets Monitor] 미국 소비의 명(明)과 암(暗) - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 

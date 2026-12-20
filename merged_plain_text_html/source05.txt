@@ -1036,7 +1036,7 @@ Spot Brief
 
 Source PDF: all report pdf/[債券] Weekly Credit Monitor - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-15
+Date: 2026-12-08
 Pages: 18
 Extraction status: ok
 
@@ -6283,8 +6283,8 @@ KODEX 레버리지
 ## Document 121: [投資] [IBKS Market Comment] 다음 주 FOMC는 경계, 11월 물가는 기대 - IBK투자증권
 
 Source PDF: all report pdf/[投資] [IBKS Market Comment] 다음 주 FOMC는 경계, 11월 물가는 기대 - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 
@@ -18845,8 +18845,8 @@ SK오션플랜트
 ## Document 292: [產業] 국산 전기차에 힘을 실어준다 - 하나증권
 
 Source PDF: all report pdf/[產業] 국산 전기차에 힘을 실어준다 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -22101,8 +22101,8 @@ Compliance Notice
 ## Document 326: [產業] 엔비디아, 스페이스X와 우주 AI서버랙 공개 - 유진투자증권
 
 Source PDF: all report pdf/[產業] 엔비디아, 스페이스X와 우주 AI서버랙 공개 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

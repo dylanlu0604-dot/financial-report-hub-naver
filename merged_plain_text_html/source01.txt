@@ -7503,7 +7503,7 @@ KOSPI
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-18
+Date: 2026-12-11
 Pages: 1
 Extraction status: ok
 
@@ -24364,8 +24364,8 @@ Compliance Notice
 ## Document 198: [投資] 신한 M.R.I_ 반등 동력은 확인, 추세 전환 시험대에 선 KOSPI - 신한투자증권
 
 Source PDF: all report pdf/[投資] 신한 M.R.I_ 반등 동력은 확인, 추세 전환 시험대에 선 KOSPI - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 
@@ -26091,8 +26091,8 @@ LNGC LPGC
 ## Document 231: [產業] 9월 SMP가 낮았던 이유 - 하나증권
 
 Source PDF: all report pdf/[產業] 9월 SMP가 낮았던 이유 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 9
 Extraction status: ok
 
@@ -28211,8 +28211,8 @@ Appendix
 ## Document 294: [產業] 기대 이상으로 호재가 많네요 - 하나증권
 
 Source PDF: all report pdf/[產業] 기대 이상으로 호재가 많네요 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 10
 Extraction status: ok
 
@@ -28765,7 +28765,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산 Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-07
 Pages: 4
 Extraction status: ok
 

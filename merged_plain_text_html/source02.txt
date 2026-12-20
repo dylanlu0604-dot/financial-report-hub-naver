@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 018: [債券] [FI Comment] 미래대응기금의 채권시장 영향 점검 - 한화투자증권
 
 Source PDF: all report pdf/[債券] [FI Comment] 미래대응기금의 채권시장 영향 점검 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 12
 Extraction status: ok
 
@@ -18119,8 +18119,8 @@ Crypto [한화리서치]
 ## Document 240: [產業] [ESG] 한진칼 0.41%, 추격보다 블록 25%의 행방이 먼저 - 한화투자증권
 
 Source PDF: all report pdf/[產業] [ESG] 한진칼 0.41%, 추격보다 블록 25%의 행방이 먼저 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -18564,7 +18564,7 @@ ESG
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 1
 Extraction status: ok
 
@@ -22250,8 +22250,8 @@ Compliance Notice
 ## Document 320: [產業] 악재보단 호재에 반응하기 시작 - 하나증권
 
 Source PDF: all report pdf/[產業] 악재보단 호재에 반응하기 시작 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -24087,8 +24087,8 @@ YoY 증가율(우)
 ## Document 362: [產業] 하나 Biweekly 제약_바이오_ 정책과 대외 변수에서 수급 찾기 - 하나증권
 
 Source PDF: all report pdf/[產業] 하나 Biweekly 제약_바이오_ 정책과 대외 변수에서 수급 찾기 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 16
 Extraction status: ok
 

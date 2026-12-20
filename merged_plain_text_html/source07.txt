@@ -268,8 +268,8 @@ Compliance Notice
 ## Document 023: [債券] Daily Bond Morning Brief(2026.12.04) - 다올투자증권
 
 Source PDF: all report pdf/[債券] Daily Bond Morning Brief(2026.12.04) - 다올투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -793,8 +793,8 @@ WGBI 전략이 확대될수록, 혹은 선
 ## Document 050: [債券] 채권 Daily (2026.12.04) - 유안타증권
 
 Source PDF: all report pdf/[債券] 채권 Daily (2026.12.04) - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -3433,8 +3433,8 @@ Compliance notice
 ## Document 170: [投資] Shinhan China Weekly(12월 1주차) - 신한투자증권
 
 Source PDF: all report pdf/[投資] Shinhan China Weekly(12월 1주차) - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 
@@ -5820,8 +5820,8 @@ Compliance Notice
 ## Document 187: [投資] 디지털 자산 Weekly; 바이낸스 홍콩 주식 거래, 앤트로픽 양자내성암호 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 디지털 자산 Weekly; 바이낸스 홍콩 주식 거래, 앤트로픽 양자내성암호 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 
@@ -6379,8 +6379,8 @@ Compliance Notice
 ## Document 194: [投資] 비트코인에게 남은 시간_ AI·양자컴퓨팅 쇼크 점검 - 유진투자증권
 
 Source PDF: all report pdf/[投資] 비트코인에게 남은 시간_ AI·양자컴퓨팅 쇼크 점검 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 
@@ -22585,7 +22585,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-09
+Date: 2026-12-10
 Pages: 4
 Extraction status: ok
 
@@ -28074,7 +28074,7 @@ ZEW 경기기대지수(좌)
 
 Source PDF: all report pdf/[總經] 신한 Econ Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 5
 Extraction status: ok
 

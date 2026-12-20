@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 012: [債券] 2027년 예산안_ 개선될 수급, 제한될 스팁 - 신한투자증권
 
 Source PDF: all report pdf/[債券] 2027년 예산안_ 개선될 수급, 제한될 스팁 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 14
 Extraction status: ok
 
@@ -7036,8 +7036,8 @@ Compliance Notice
 ## Document 070: [投資] 12_04 달러, 위험회피에 강세 - 키움증권
 
 Source PDF: all report pdf/[投資] 12_04 달러, 위험회피에 강세 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -16671,8 +16671,8 @@ Sell(매도) 시장대비 -20% 이상 주가 하락 예상
 ## Document 274: [產業] OEM들이 이야기하는 2027 EV 배터리 시장 주요 이슈 - 하나증권
 
 Source PDF: all report pdf/[產業] OEM들이 이야기하는 2027 EV 배터리 시장 주요 이슈 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

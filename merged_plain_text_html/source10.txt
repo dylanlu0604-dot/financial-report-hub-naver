@@ -19866,8 +19866,8 @@ OpFCF 68  4  60  73  75   자기자본 96.1  95.9  97.1  97.5  97.9
 ## Document 301: [產業] 다시 거버넌스 개혁에 대한 기대감 확대 중 - 한화투자증권
 
 Source PDF: all report pdf/[產業] 다시 거버넌스 개혁에 대한 기대감 확대 중 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -22824,8 +22824,8 @@ Sell(비중축소) 0
 ## Document 336: [產業] 일본 공작기계 업체들, 또 한 번 높아진 수주 전망 - 하나증권
 
 Source PDF: all report pdf/[產業] 일본 공작기계 업체들, 또 한 번 높아진 수주 전망 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 

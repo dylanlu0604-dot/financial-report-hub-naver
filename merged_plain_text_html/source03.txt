@@ -496,7 +496,7 @@ IRS(%) CRS(%) Spread(bp)
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 2
 Extraction status: ok
 
@@ -685,8 +685,8 @@ WTI 근월물($) 102.87  0.1% 3.4% 79.2%
 ## Document 039: [債券] 메타가 RE100에서 탈퇴한 이유는_ - 하나증권
 
 Source PDF: all report pdf/[債券] 메타가 RE100에서 탈퇴한 이유는_ - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 13
 Extraction status: ok
 
@@ -3484,8 +3484,8 @@ Compliance Notice
 ## Document 094: [投資] 12월, 반격을 준비하는 증시 - 대신증권
 
 Source PDF: all report pdf/[投資] 12월, 반격을 준비하는 증시 - 대신증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 153
 Extraction status: ok
 
@@ -16504,7 +16504,7 @@ K200 선물
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 8
 Extraction status: ok
 
@@ -23042,7 +23042,7 @@ top picks에 추가 제시함
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요 (로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-04
+Date: 2026-12-08
 Pages: 1
 Extraction status: ok
 

@@ -6164,8 +6164,8 @@ SK스퀘어
 ## Document 132: [投資] [QWER] 12월 1주차 - 사이클 하락기 대응 스크리닝 - 유안타증권
 
 Source PDF: all report pdf/[投資] [QWER] 12월 1주차 - 사이클 하락기 대응 스크리닝 - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 12
 Extraction status: ok
 
@@ -7342,8 +7342,8 @@ VPBank 6.60% ~1.6%p 8.20%
 ## Document 156: [投資] AI의 약한 고리 점검_ 코어위브, 네비우스, 오라클 - DS투자증권
 
 Source PDF: all report pdf/[投資] AI의 약한 고리 점검_ 코어위브, 네비우스, 오라클 - DS투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 32
 Extraction status: ok
 
@@ -27929,8 +27929,8 @@ Macro Review [한화리서치]
 ## Document 382: [總經] 12_04, Kiwoom Morning Letter - 키움증권
 
 Source PDF: all report pdf/[總經] 12_04, Kiwoom Morning Letter - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 
@@ -28934,8 +28934,8 @@ GDP 성장률
 ## Document 407: [總經] Market Weekly Check ME up! - 다올투자증권
 
 Source PDF: all report pdf/[總經] Market Weekly Check ME up! - 다올투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-04
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 
@@ -29577,7 +29577,7 @@ DAISHIN SECURITIES
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-07
+Date: 2026-12-14
 Pages: 4
 Extraction status: ok
 
