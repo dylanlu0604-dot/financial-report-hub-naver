@@ -8971,7 +8971,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] ESG snapshot - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-11
+Date: 2026-12-18
 Pages: 1
 Extraction status: ok
 
@@ -20813,7 +20813,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-10
+Date: 2026-12-09
 Pages: 4
 Extraction status: ok
 

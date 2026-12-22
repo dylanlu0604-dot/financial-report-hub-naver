@@ -26147,7 +26147,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[總經] 신한 Econ Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-07
 Pages: 5
 Extraction status: ok
 

@@ -13902,7 +13902,7 @@ Strategy Idea
 
 Source PDF: all report pdf/[產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-08
+Date: 2026-12-22
 Pages: 7
 Extraction status: ok
 
