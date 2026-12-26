@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 005: [債券] 12월 FOMC 리뷰_ 인상의 중후반부에 진입 - 유진투자증권
 
 Source PDF: all report pdf/[債券] 12월 FOMC 리뷰_ 인상의 중후반부에 진입 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -295,8 +295,8 @@ Compliance Notice
 ## Document 007: [債券] 12월 FOMC_ 추가 인상의 명분은 충분, 그러나 점도표만큼은 아닐 것 - 교보증권
 
 Source PDF: all report pdf/[債券] 12월 FOMC_ 추가 인상의 명분은 충분, 그러나 점도표만큼은 아닐 것 - 교보증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 8
 Extraction status: ok
 
@@ -3494,8 +3494,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 060: [投資] 12_10, 매파적이었으나 감당가능했던 12월 FOMC - 키움증권
 
 Source PDF: all report pdf/[投資] 12_10, 매파적이었으나 감당가능했던 12월 FOMC - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -10172,7 +10172,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 화수분전략 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 15
 Extraction status: ok
 
@@ -16291,8 +16291,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 283: [產業] 잠들지 않는 미국 증시 - 하나증권
 
 Source PDF: all report pdf/[產業] 잠들지 않는 미국 증시 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -19146,8 +19146,8 @@ Adj.Price Adj.Target Price(원)
 ## Document 313: [總經] (매크로 따라잡기) 12월 FOMC_ 연준의 긴축 의지와 제약 요인 - 키움증권
 
 Source PDF: all report pdf/[總經] (매크로 따라잡기) 12월 FOMC_ 연준의 긴축 의지와 제약 요인 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 8
 Extraction status: ok
 

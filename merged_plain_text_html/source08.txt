@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 017: [債券] [FOMC 리뷰] 1월 연속 인상 전망 - 한화투자증권
 
 Source PDF: all report pdf/[債券] [FOMC 리뷰] 1월 연속 인상 전망 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -291,8 +291,8 @@ PCE 상승률
 ## Document 019: [債券] Daily Bond Morning Brief(2026.12.10) - 다올투자증권
 
 Source PDF: all report pdf/[債券] Daily Bond Morning Brief(2026.12.10) - 다올투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -737,7 +737,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-10
+Date: 2026-12-11
 Pages: 2
 Extraction status: ok
 
@@ -7313,8 +7313,8 @@ Appendix
 ## Document 141: [投資] Equity Strategy - 12월 FOMC회의_ 예정된 수순 - 유진투자증권
 
 Source PDF: all report pdf/[投資] Equity Strategy - 12월 FOMC회의_ 예정된 수순 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -7801,8 +7801,8 @@ Compliance Notice
 ## Document 146: [投資] ETF Strategy - ETF 시장 모니터_소외 섹터 반등 - 유진투자증권
 
 Source PDF: all report pdf/[投資] ETF Strategy - ETF 시장 모니터_소외 섹터 반등 - 유진투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 13
 Extraction status: ok
 
@@ -10405,7 +10405,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] 이번 주 포커 s - 대신증권.pdf
 Report source: Naver Securities
-Date: 2026-12-23
+Date: 2026-12-16
 Pages: 1
 Extraction status: ok
 
@@ -17032,8 +17032,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 257: [產業] 미국 국방수권법과 보스턴다이나믹스 청문회_ 탈중국으로 수렴 - DS투자증권
 
 Source PDF: all report pdf/[產業] 미국 국방수권법과 보스턴다이나믹스 청문회_ 탈중국으로 수렴 - DS투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -21165,7 +21165,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 4
 Extraction status: ok
 
@@ -21496,8 +21496,8 @@ Compliance Notice
 ## Document 350: [總經] 열어둔 백투백 인상 - 신한투자증권
 
 Source PDF: all report pdf/[總經] 열어둔 백투백 인상 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 

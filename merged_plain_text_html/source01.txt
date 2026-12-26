@@ -4186,7 +4186,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 8
 Extraction status: ok
 
@@ -16275,8 +16275,8 @@ Compliance Notice
 ## Document 194: [產業] [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원 - 한화투자증권
 
 Source PDF: all report pdf/[產業] [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -16865,7 +16865,7 @@ Compliance notice
 
 Source PDF: all report pdf/[產業] Weekly Amazon Beauty Check - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 10
 Extraction status: ok
 

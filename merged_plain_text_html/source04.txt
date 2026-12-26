@@ -6,8 +6,8 @@ NotebookLM import text with Markdown headings for each report, source PDF, and p
 ## Document 006: [債券] 12월 FOMC_ 금리 인상보다 중요한 것은 긴축의 종착점 - iM증권
 
 Source PDF: all report pdf/[債券] 12월 FOMC_ 금리 인상보다 중요한 것은 긴축의 종착점 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -7233,8 +7233,8 @@ KOSPI
 ## Document 134: [投資] AI 악재에 외국인 순매도 지속, 12 월 FOMC 앞둔 경계 국면 - 대신증권
 
 Source PDF: all report pdf/[投資] AI 악재에 외국인 순매도 지속, 12 월 FOMC 앞둔 경계 국면 - 대신증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

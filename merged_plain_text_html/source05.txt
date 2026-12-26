@@ -8689,8 +8689,8 @@ Compliance Notice
 ## Document 161: [投資] 닷컴 시대의 복기_ 1998년 vs. 2000년 조정 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 닷컴 시대의 복기_ 1998년 vs. 2000년 조정 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 14
 Extraction status: ok
 
@@ -11332,7 +11332,7 @@ IBKS RESEARCH │33
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-10
+Date: 2026-12-11
 Pages: 1
 Extraction status: ok
 
@@ -12959,8 +12959,8 @@ Underweight (비중축소)
 ## Document 234: [產業] ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사 - 한화투자증권
 
 Source PDF: all report pdf/[產業] ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-10
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -14321,7 +14321,7 @@ COMPLIANCE NOTICE
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요(로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-11
+Date: 2026-12-15
 Pages: 1
 Extraction status: ok
 
@@ -19378,7 +19378,7 @@ and has been licensed for use by [Licensee].
 
 Source PDF: all report pdf/[總經] 신한 Econ Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 5
 Extraction status: ok
 
