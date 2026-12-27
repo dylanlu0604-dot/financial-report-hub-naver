@@ -2,101 +2,101 @@
   {
     "html_file": "source01.html",
     "text_file": "source01.txt",
-    "documents": 30,
-    "characters": 432896,
-    "html_bytes": 787877,
-    "text_bytes": 776086,
-    "first_title": "013_[債券] Eugenes FICC Update - 유진투자증권",
-    "last_title": "323_[總經] 점점 더 강해지는 달러, 원인은_ - iM증권"
+    "documents": 27,
+    "characters": 408163,
+    "html_bytes": 734485,
+    "text_bytes": 724302,
+    "first_title": "017_[債券] 달러-원 환율_ 1,300원 하향 돌파의 조건 - 유진투자증권",
+    "last_title": "280_[總經] 4.1%의 속사정 - 한화투자증권"
   },
   {
     "html_file": "source02.html",
     "text_file": "source02.txt",
-    "documents": 32,
-    "characters": 433969,
-    "html_bytes": 745292,
-    "text_bytes": 737828,
-    "first_title": "005_[債券] 2027년 상반기 유럽 기간 프리미엄 점검 - 신한투자증권",
-    "last_title": "315_[總經] 미국 11월 PPI_ 생산비 부담, 전가와 감내 사이 - SK증권"
+    "documents": 29,
+    "characters": 408270,
+    "html_bytes": 703438,
+    "text_bytes": 694889,
+    "first_title": "001_[債券] 12_14 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "284_[總經] ECB, Terminal Rate 도달 - 한화투자증권"
   },
   {
     "html_file": "source03.html",
     "text_file": "source03.txt",
-    "documents": 33,
-    "characters": 432754,
-    "html_bytes": 718997,
-    "text_bytes": 711055,
-    "first_title": "015_[債券] 元大金利_ 환율과 금리의 판도를 바꾼 Chip Dollar - 유안타증권",
-    "last_title": "307_[總經] 1월 Econ Signal; 변곡점을 가늠하는 주요국 긴축 - 신한투자증권"
+    "documents": 30,
+    "characters": 408235,
+    "html_bytes": 686242,
+    "text_bytes": 679648,
+    "first_title": "003_[債券] 12월 BOJ_ 우에다의 'work to do' - 유진투자증권",
+    "last_title": "264_[總經] (매크로 따라잡기) 외환 수급이 주도하는 환율 방향성 - 키움증권"
   },
   {
     "html_file": "source04.html",
     "text_file": "source04.txt",
-    "documents": 32,
-    "characters": 432902,
-    "html_bytes": 756663,
-    "text_bytes": 749056,
-    "first_title": "002_[債券] 12_21 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "324_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
+    "documents": 30,
+    "characters": 408236,
+    "html_bytes": 695623,
+    "text_bytes": 686873,
+    "first_title": "007_[債券] [CrediVille_ESG] 채권자는 3등 이해관계자가 아니다 - 하나증권",
+    "last_title": "292_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
   },
   {
     "html_file": "source05.html",
     "text_file": "source05.txt",
-    "documents": 33,
-    "characters": 434574,
-    "html_bytes": 749883,
-    "text_bytes": 740246,
-    "first_title": "003_[債券] 12월 BOJ_ 우에다의 'work to do' - 유진투자증권",
-    "last_title": "303_[總經] 12_24 Weekly Macro _ 연말 금융시장 동향과 주요 경제지표 점검 - 키움증권"
+    "documents": 30,
+    "characters": 407470,
+    "html_bytes": 711027,
+    "text_bytes": 703626,
+    "first_title": "006_[債券] [26년 12월 BOJ 금정위 Preview] 인상전망. 속도는 유지, 최종금리는 2.00% - SK증권",
+    "last_title": "269_[總經] 12_16, Kiwoom Morning Letter - 키움증권"
   },
   {
     "html_file": "source06.html",
     "text_file": "source06.txt",
-    "documents": 33,
-    "characters": 434612,
-    "html_bytes": 734930,
-    "text_bytes": 727544,
-    "first_title": "009_[債券] [FI Weekly] Warsh는 무엇으로 금융여건을 판단하나 - 한화투자증권",
-    "last_title": "319_[總經] 신한 FX Check-up - 신한투자증권"
+    "documents": 30,
+    "characters": 408184,
+    "html_bytes": 665608,
+    "text_bytes": 659351,
+    "first_title": "008_[債券] [FI Comment] 미래대응기금과 수급환경 - 한화투자증권",
+    "last_title": "287_[總經] 수급보다 달러화 - iM증권"
   },
   {
     "html_file": "source07.html",
     "text_file": "source07.txt",
-    "documents": 33,
-    "characters": 433787,
-    "html_bytes": 708205,
-    "text_bytes": 698507,
-    "first_title": "001_[債券] 12_14 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "318_[總經] 신한 Econ Check-up - 신한투자증권"
+    "documents": 29,
+    "characters": 406397,
+    "html_bytes": 687728,
+    "text_bytes": 680091,
+    "first_title": "002_[債券] 12_21 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "285_[總經] 경제의 판도를 움직이는 변수들 - 유안타증권"
   },
   {
     "html_file": "source08.html",
     "text_file": "source08.txt",
-    "documents": 33,
-    "characters": 434538,
-    "html_bytes": 724680,
-    "text_bytes": 718116,
-    "first_title": "010_[債券] [FI Weekly] 수급이 주도하는 질서 - 한화투자증권",
-    "last_title": "322_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
+    "documents": 29,
+    "characters": 406421,
+    "html_bytes": 670962,
+    "text_bytes": 663285,
+    "first_title": "025_[債券] 유동성이 이끈 여전채 강세 - 신한투자증권",
+    "last_title": "288_[總經] 신한 Econ Check-up - 신한투자증권"
   },
   {
     "html_file": "source09.html",
     "text_file": "source09.txt",
-    "documents": 33,
-    "characters": 434442,
-    "html_bytes": 707487,
-    "text_bytes": 699688,
-    "first_title": "022_[債券] 미래대응기금 코멘트_ 70조 매수여력 - iM증권",
-    "last_title": "306_[總經] 19년 연준 피벗 사례가 재연될 수 있다 - iM증권"
+    "documents": 30,
+    "characters": 406441,
+    "html_bytes": 661361,
+    "text_bytes": 654931,
+    "first_title": "005_[債券] 2027년 상반기 유럽 기간 프리미엄 점검 - 신한투자증권",
+    "last_title": "291_[總經] 유가, 추가 하락할까_ - iM증권"
   },
   {
     "html_file": "source10.html",
     "text_file": "source10.txt",
-    "documents": 32,
-    "characters": 432896,
-    "html_bytes": 700786,
-    "text_bytes": 693394,
-    "first_title": "004_[債券] 2000년, 2018년 어느 쪽을 닮았나 - 신한투자증권",
-    "last_title": "314_[總經] 경제의 판도를 움직이는 변수들 - 유안타증권"
+    "documents": 30,
+    "characters": 408261,
+    "html_bytes": 670036,
+    "text_bytes": 662190,
+    "first_title": "031_[債券] 채권 Daily (2026.12.21) - 유안타증권",
+    "last_title": "294_[總經] 회색 코뿔소, 하이퍼스케일러 부외 부채 - iM증권"
   }
 ]
