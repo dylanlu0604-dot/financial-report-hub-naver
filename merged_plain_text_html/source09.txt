@@ -276,8 +276,8 @@ Compliance notice
 ## Document 024: [債券] 셧다운 가능성과 대응 전략 - 신한투자증권
 
 Source PDF: all report pdf/[債券] 셧다운 가능성과 대응 전략 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 13
 Extraction status: ok
 
@@ -5392,8 +5392,8 @@ Compliance Notice
 ## Document 154: [投資] 신한 M.R.I_ 침투율로 읽는 기술 사이클, 인프라에서 서비스로 - 신한투자증권
 
 Source PDF: all report pdf/[投資] 신한 M.R.I_ 침투율로 읽는 기술 사이클, 인프라에서 서비스로 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -6699,8 +6699,8 @@ ESG
 ## Document 186: [產業] CATL 소듐 ESS 첫 출하_ LFP 다음은 소듐_ - SK증권
 
 Source PDF: all report pdf/[產業] CATL 소듐 ESS 첫 출하_ LFP 다음은 소듐_ - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

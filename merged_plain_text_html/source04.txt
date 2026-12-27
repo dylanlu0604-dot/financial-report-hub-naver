@@ -2806,8 +2806,8 @@ Credit Analysis
 ## Document 029: [債券] 채권 Daily (2026.12.11) - 유안타증권
 
 Source PDF: all report pdf/[債券] 채권 Daily (2026.12.11) - 유안타증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -8538,8 +8538,8 @@ Tencent Mobility 803,658 (4.30) - (특별관계자 제외)
 ## Document 215: [產業] 공급부족이 만드는 판가인상 사이클 - 하나증권
 
 Source PDF: all report pdf/[產業] 공급부족이 만드는 판가인상 사이클 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -8840,8 +8840,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15%~15% 등락
 ## Document 223: [產業] 기업은행-KDB생명 이슈 Comment - iM증권
 
 Source PDF: all report pdf/[產業] 기업은행-KDB생명 이슈 Comment - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -13017,8 +13017,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 267: [產業] 지주회사 밸류에이션 점검 - SK증권
 
 Source PDF: all report pdf/[產業] 지주회사 밸류에이션 점검 - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 6
 Extraction status: ok
 

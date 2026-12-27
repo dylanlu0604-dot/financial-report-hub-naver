@@ -1397,8 +1397,8 @@ DS INVESTMENT & SECURITIES
 ## Document 050: [投資] 12_11, 브로드컴이 증명한 수요, 엔스케일이 드러낸 자금 조달 문제 - 키움증권
 
 Source PDF: all report pdf/[投資] 12_11, 브로드컴이 증명한 수요, 엔스케일이 드러낸 자금 조달 문제 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 

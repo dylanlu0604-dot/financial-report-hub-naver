@@ -14722,8 +14722,8 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 ## Document 227: [產業] 다올투자증권 일반주주의 가격은 이사회 몫 - 한화투자증권
 
 Source PDF: all report pdf/[產業] 다올투자증권 일반주주의 가격은 이사회 몫 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -15920,7 +15920,7 @@ Adj.Price Adj.Target Price(원)
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요(로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-11
+Date: 2026-12-15
 Pages: 1
 Extraction status: ok
 
@@ -19947,7 +19947,7 @@ Compliance notice
 
 Source PDF: all report pdf/[總經] 신한 FX Check-up - 신한투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 4
 Extraction status: ok
 

@@ -1247,8 +1247,8 @@ FI Weekly ▶▶ 수급이 주도하는 질서 [Fixed Income]
 ## Document 023: [債券] 브라질_ 내년 1분기까지 기준금리 동결 지속 - 신한투자증권
 
 Source PDF: all report pdf/[債券] 브라질_ 내년 1분기까지 기준금리 동결 지속 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -9215,7 +9215,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[投資] [Quant Comment] 국내외 주간 이익 동향 체크 - 하나증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-21
 Pages: 8
 Extraction status: ok
 
@@ -13395,7 +13395,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-14
+Date: 2026-12-15
 Pages: 1
 Extraction status: ok
 
@@ -16558,8 +16558,8 @@ DS INVESTMENT & SECURITIES
 ## Document 217: [產業] 광통신보다는 무선 장비주 보세요 - 하나증권
 
 Source PDF: all report pdf/[產業] 광통신보다는 무선 장비주 보세요 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 10
 Extraction status: ok
 
@@ -17090,7 +17090,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 디지털 자산Daily - 유안타증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 4
 Extraction status: ok
 
@@ -17269,8 +17269,8 @@ Appendix
 ## Document 237: [產業] 비가 오면 비싸지는 SMP - 하나증권
 
 Source PDF: all report pdf/[產業] 비가 오면 비싸지는 SMP - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 9
 Extraction status: ok
 
@@ -18566,8 +18566,8 @@ Compliance Notice
 ## Document 305: [總經] 12월 FOMC 리뷰_ Higher, not Longer - DS투자증권
 
 Source PDF: all report pdf/[總經] 12월 FOMC 리뷰_ Higher, not Longer - DS투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-11
+Report source: Unknown
+Date: 未知日期
 Pages: 11
 Extraction status: ok
 
