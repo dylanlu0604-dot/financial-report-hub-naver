@@ -2,101 +2,101 @@
   {
     "html_file": "source01.html",
     "text_file": "source01.txt",
-    "documents": 27,
-    "characters": 485408,
-    "html_bytes": 885941,
-    "text_bytes": 878872,
-    "first_title": "037_[公司] [005930] 삼성전자 - 약세 시나리오를 선반영한 주가 - 신한투자증권",
-    "last_title": "316_[總經] 점점 더 강해지는 달러, 원인은_ - iM증권"
+    "documents": 24,
+    "characters": 454328,
+    "html_bytes": 817329,
+    "text_bytes": 811800,
+    "first_title": "001_[債券] 12_21 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "290_[總經] 미국 11월 PPI_ 생산비 부담, 전가와 감내 사이 - SK증권"
   },
   {
     "html_file": "source02.html",
     "text_file": "source02.txt",
-    "documents": 30,
-    "characters": 484723,
-    "html_bytes": 829135,
-    "text_bytes": 819476,
-    "first_title": "013_[債券] ECB_ 내년 동결 예상. 그러나 남겨둔 추가 인상 여지 - 신한투자증권",
-    "last_title": "311_[總經] 신한 FX Check-up - 신한투자증권"
+    "documents": 28,
+    "characters": 453721,
+    "html_bytes": 791923,
+    "text_bytes": 784002,
+    "first_title": "007_[債券] [26년 12월 BOJ 금정위 Preview] 인상전망. 속도는 유지, 최종금리는 2.00% - SK증권",
+    "last_title": "277_[總經] 12_21, Kiwoom Morning Letter - 키움증권"
   },
   {
     "html_file": "source03.html",
     "text_file": "source03.txt",
-    "documents": 31,
-    "characters": 485509,
-    "html_bytes": 873187,
-    "text_bytes": 862250,
-    "first_title": "001_[債券] 12_21 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "296_[總經] 12_24 Weekly Macro _ 연말 금융시장 동향과 주요 경제지표 점검 - 키움증권"
+    "documents": 29,
+    "characters": 454208,
+    "html_bytes": 844746,
+    "text_bytes": 834342,
+    "first_title": "008_[債券] [CrediVille_ESG] 채권자는 3등 이해관계자가 아니다 - 하나증권",
+    "last_title": "296_[總經] 장단기 금리차, 이벤트 보다는 방향성을 제시 중 - 대신증권"
   },
   {
     "html_file": "source04.html",
     "text_file": "source04.txt",
-    "documents": 32,
-    "characters": 483716,
-    "html_bytes": 814417,
-    "text_bytes": 805890,
-    "first_title": "005_[債券] 2027년 상반기 유럽 기간 프리미엄 점검 - 신한투자증권",
-    "last_title": "314_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
+    "documents": 30,
+    "characters": 453016,
+    "html_bytes": 730869,
+    "text_bytes": 723928,
+    "first_title": "002_[債券] 12_28 Kiwoom Fixed Income Weekly Review - 키움증권",
+    "last_title": "283_[總經] 12_29, Kiwoom Morning Letter - 키움증권"
   },
   {
     "html_file": "source05.html",
     "text_file": "source05.txt",
-    "documents": 32,
-    "characters": 485330,
-    "html_bytes": 827033,
-    "text_bytes": 819706,
-    "first_title": "003_[債券] 12월 BOJ_ 우에다의 'work to do' - 유진투자증권",
-    "last_title": "307_[總經] 경제의 판도를 움직이는 변수들 - 유안타증권"
+    "documents": 31,
+    "characters": 453066,
+    "html_bytes": 769015,
+    "text_bytes": 762673,
+    "first_title": "005_[債券] 2027년 상반기 유럽 기간 프리미엄 점검 - 신한투자증권",
+    "last_title": "295_[總經] 장단기 금리 스프레드 역전, 꼭 침체 신호인가_ - iM증권"
   },
   {
     "html_file": "source06.html",
     "text_file": "source06.txt",
-    "documents": 32,
-    "characters": 483665,
-    "html_bytes": 771657,
-    "text_bytes": 765256,
-    "first_title": "002_[債券] 12_28 Kiwoom Fixed Income Weekly Review - 키움증권",
-    "last_title": "297_[總經] 12_24, Kiwoom Morning Letter - 키움증권"
+    "documents": 31,
+    "characters": 453986,
+    "html_bytes": 789536,
+    "text_bytes": 781865,
+    "first_title": "012_[債券] BOJ_ 내년 1분기까지 최종금리 불확실성 연장 - 신한투자증권",
+    "last_title": "292_[總經] 신한 Econ Check-up - 신한투자증권"
   },
   {
     "html_file": "source07.html",
     "text_file": "source07.txt",
-    "documents": 33,
-    "characters": 484714,
-    "html_bytes": 812467,
-    "text_bytes": 804089,
-    "first_title": "007_[債券] [26년 12월 BOJ 금정위 Preview] 인상전망. 속도는 유지, 최종금리는 2.00% - SK증권",
-    "last_title": "312_[總經] 유가 하락, 긴축을 연장할까_ - 신한투자증권"
+    "documents": 31,
+    "characters": 453865,
+    "html_bytes": 790608,
+    "text_bytes": 782058,
+    "first_title": "003_[債券] 12월 BOJ_ 우에다의 'work to do' - 유진투자증권",
+    "last_title": "287_[總經] [Global Markets Monitor] 1월 효과(January Effect)를 기대해도 될까 - IBK투자증권"
   },
   {
     "html_file": "source08.html",
     "text_file": "source08.txt",
-    "documents": 33,
-    "characters": 485662,
-    "html_bytes": 796672,
-    "text_bytes": 789280,
-    "first_title": "009_[債券] [FI Comment] 미래대응기금과 수급환경 - 한화투자증권",
-    "last_title": "303_[總經] [Global Markets Monitor] 1월 효과(January Effect)를 기대해도 될까 - IBK투자증권"
+    "documents": 31,
+    "characters": 454154,
+    "html_bytes": 705047,
+    "text_bytes": 696555,
+    "first_title": "017_[債券] 미래대응기금 수요 추정. 더 강해질 연초 효과 - 신한투자증권",
+    "last_title": "297_[總經] 점점 더 강해지는 달러, 원인은_ - iM증권"
   },
   {
     "html_file": "source09.html",
     "text_file": "source09.txt",
-    "documents": 33,
-    "characters": 485629,
-    "html_bytes": 779312,
-    "text_bytes": 769979,
-    "first_title": "028_[債券] 채권 Daily (26.12.17) - 유안타증권",
-    "last_title": "315_[總經] 장단기 금리차, 이벤트 보다는 방향성을 제시 중 - 대신증권"
+    "documents": 31,
+    "characters": 454048,
+    "html_bytes": 705954,
+    "text_bytes": 697083,
+    "first_title": "010_[債券] [FI Weekly] 보험사와 초장기채 시장 - 한화투자증권",
+    "last_title": "281_[總經] 12_24, Kiwoom Morning Letter - 키움증권"
   },
   {
     "html_file": "source10.html",
     "text_file": "source10.txt",
-    "documents": 33,
-    "characters": 485607,
-    "html_bytes": 819653,
-    "text_bytes": 811502,
-    "first_title": "012_[債券] BOJ_ 내년 1분기까지 최종금리 불확실성 연장 - 신한투자증권",
-    "last_title": "304_[總經] [Global Markets Monitor] Who's Coming to Town_ Santa or Satan_ - IBK투자증권"
+    "documents": 31,
+    "characters": 453640,
+    "html_bytes": 728248,
+    "text_bytes": 720814,
+    "first_title": "013_[債券] ECB_ 내년 동결 예상. 그러나 남겨둔 추가 인상 여지 - 신한투자증권",
+    "last_title": "282_[總經] 12_28, Kiwoom Morning Letter - 키움증권"
   }
 ]
