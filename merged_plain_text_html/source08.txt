@@ -8912,8 +8912,8 @@ SK 증권 유니버스 투자등급 비율 (2026 년 12 월 17 일 기준)  매�
 ## Document 190: [產業] LG이노텍 투자공시와 PCB 업종에 대한 의견 - iM증권
 
 Source PDF: all report pdf/[產業] LG이노텍 투자공시와 PCB 업종에 대한 의견 - iM증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 4
 Extraction status: ok
 
@@ -15442,8 +15442,8 @@ Compliance Notice
 ## Document 244: [產業] 인적분할 재상장 성과, 존속회사는 61건 중 12건만 시장 상회 - 한화투자증권
 
 Source PDF: all report pdf/[產業] 인적분할 재상장 성과, 존속회사는 61건 중 12건만 시장 상회 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -17016,8 +17016,8 @@ Adj. Price Adj. Target Price(원)
 ## Document 273: [總經] 12_16, Kiwoom Morning Letter - 키움증권
 
 Source PDF: all report pdf/[總經] 12_16, Kiwoom Morning Letter - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 

@@ -218,7 +218,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[債券] Eugenes FICC Update - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 2
 Extraction status: ok
 
@@ -3842,8 +3842,8 @@ Compliance Notice
 ## Document 106: [投資] [주황전략] KOSPI 자본비만과 조삼모사 - 한화투자증권
 
 Source PDF: all report pdf/[投資] [주황전략] KOSPI 자본비만과 조삼모사 - 한화투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 7
 Extraction status: ok
 
@@ -10767,7 +10767,7 @@ Adj.Price Adj.Target Price(원)
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 1
 Extraction status: ok
 
@@ -11330,7 +11330,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[產業] Weekly Amazon Beauty Check - SK증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 10
 Extraction status: ok
 
@@ -18420,8 +18420,8 @@ Key Chart: 아시아→유럽 컨테이너 물동량
 ## Document 247: [產業] 제약_바이오 인싸이트_ 2027 년 R&D 트렌드를 찾아서 - 키움증권
 
 Source PDF: all report pdf/[產業] 제약_바이오 인싸이트_ 2027 년 R&D 트렌드를 찾아서 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 

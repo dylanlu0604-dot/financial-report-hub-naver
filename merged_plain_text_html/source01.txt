@@ -728,8 +728,8 @@ Compliance Notice
 ## Document 019: [債券] 연말 연초 전망 및 대응전략 - 하나증권
 
 Source PDF: all report pdf/[債券] 연말 연초 전망 및 대응전략 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 14
 Extraction status: ok
 
@@ -23367,8 +23367,8 @@ Compliance notice
 ## Document 288: [總經] [Global Markets Monitor] Who's Coming to Town_ Santa or Satan_ - IBK투자증권
 
 Source PDF: all report pdf/[總經] [Global Markets Monitor] Who's Coming to Town_ Santa or Satan_ - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 
@@ -23493,8 +23493,8 @@ Dovish
 ## Document 290: [總經] 미국 11월 PPI_ 생산비 부담, 전가와 감내 사이 - SK증권
 
 Source PDF: all report pdf/[總經] 미국 11월 PPI_ 생산비 부담, 전가와 감내 사이 - SK증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 

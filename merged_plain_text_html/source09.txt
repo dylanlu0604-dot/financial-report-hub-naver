@@ -4566,8 +4566,8 @@ WTI(우)
 ## Document 080: [投資] [IBKS Daily] Start with IBKS(2026.12.16) 외국인, 코스피 8거래일 연속 순매도… - IBK투자증권
 
 Source PDF: all report pdf/[投資] [IBKS Daily] Start with IBKS(2026.12.16) 외국인, 코스피 8거래일 연속 순매도… - IBK투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 1
 Extraction status: ok
 
@@ -7179,8 +7179,8 @@ Compliance Notice
 ## Document 112: [投資] AI 불확실성과 추가 긴축 우려, 수급 부담까지 중첩 - 대신증권
 
 Source PDF: all report pdf/[投資] AI 불확실성과 추가 긴축 우려, 수급 부담까지 중첩 - 대신증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
@@ -7577,8 +7577,8 @@ KOSPI
 ## Document 120: [投資] ESG Navigator(26-12); 줄어드는 저평가 유지 유인 - 신한투자증권
 
 Source PDF: all report pdf/[投資] ESG Navigator(26-12); 줄어드는 저평가 유지 유인 - 신한투자증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 40
 Extraction status: ok
 
@@ -17045,7 +17045,7 @@ Underweight(비중축소)_업종지수가 현재지수 대비 -15% 이상 하락
 
 Source PDF: all report pdf/[產業] 안녕하세요 데일리에요(로봇_방산_조선) - 유진투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-16
+Date: 2026-12-23
 Pages: 1
 Extraction status: ok
 
@@ -17223,8 +17223,8 @@ HD현대마린솔루션
 ## Document 242: [產業] 유럽 물류 확장으로 운송비 절감 기대 - 키움증권
 
 Source PDF: all report pdf/[產業] 유럽 물류 확장으로 운송비 절감 기대 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-16
+Report source: Unknown
+Date: 未知日期
 Pages: 3
 Extraction status: ok
 
