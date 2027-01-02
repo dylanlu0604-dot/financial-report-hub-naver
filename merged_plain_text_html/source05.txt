@@ -10553,7 +10553,7 @@ Compliance Notice
 
 Source PDF: all report pdf/[產業] [IBKS Daily] 인터넷_게임 - IBK투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-17
+Date: 2026-12-23
 Pages: 1
 Extraction status: ok
 
@@ -16264,8 +16264,8 @@ YoY 증가율(우)
 ## Document 245: [總經] 12_17, Kiwoom Morning Letter - 키움증권
 
 Source PDF: all report pdf/[總經] 12_17, Kiwoom Morning Letter - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-17
+Report source: Unknown
+Date: 未知日期
 Pages: 2
 Extraction status: ok
 

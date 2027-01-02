@@ -1732,8 +1732,8 @@ Fixed Income
 ## Document 028: [公司] [005930] 삼성전자 - B2C 수요 둔화는 선반영. 주주환원 정책 기대 - 하나증권
 
 Source PDF: all report pdf/[公司] [005930] 삼성전자 - B2C 수요 둔화는 선반영. 주주환원 정책 기대 - 하나증권.pdf
-Report source: Naver Securities
-Date: 2026-12-17
+Report source: Unknown
+Date: 未知日期
 Pages: 8
 Extraction status: ok
 
@@ -2981,8 +2981,8 @@ Compliance notice
 ## Document 039: [投資] 12_17 달러, 견조한 지표 속 강세 - 키움증권
 
 Source PDF: all report pdf/[投資] 12_17 달러, 견조한 지표 속 강세 - 키움증권.pdf
-Report source: Naver Securities
-Date: 2026-12-17
+Report source: Unknown
+Date: 未知日期
 Pages: 5
 Extraction status: ok
 
@@ -9835,7 +9835,7 @@ TKO
 
 Source PDF: all report pdf/[產業] [ESG & Transition] 통키[通 Keys] Transition Weekly - 한화투자증권.pdf
 Report source: Naver Securities
-Date: 2026-12-29
+Date: 2026-12-22
 Pages: 7
 Extraction status: ok
 
